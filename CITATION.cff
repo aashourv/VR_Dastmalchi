@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the manuscript below."
+title: "VR_Dastmalchi: analysis code and data for 'The brain learns building topology before it knows the building'"
+type: software
+repository-code: "https://github.com/aashourv/VR_Dastmalchi"
+authors:
+  - family-names: Dastmalchi
+    given-names: Mohammad R.
+    affiliation: "School of Architecture & Design, University of Kansas"
+  - family-names: Goli
+    given-names: Amir
+    affiliation: "School of Architecture & Design, University of Kansas"
+  - family-names: Lynn
+    given-names: Christopher W.
+    affiliation: "Department of Physics, Yale University"
+  - family-names: Ashourvan
+    given-names: Arian
+    affiliation: "Department of Psychology, University of Kansas"
+    email: ashourvan@ku.edu
+preferred-citation:
+  type: article
+  title: "The brain learns building topology before it knows the building"
+  year: 2026
+  authors:
+    - family-names: Dastmalchi
+      given-names: Mohammad R.
+    - family-names: Goli
+      given-names: Amir
+    - family-names: Lynn
+      given-names: Christopher W.
+    - family-names: Ashourvan
+      given-names: Arian
+  notes: "Manuscript under review."

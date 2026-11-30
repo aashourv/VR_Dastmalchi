@@ -1,0 +1,5 @@
+{
+ "values_json_sha256": "fa3f4b2dcce56afd415c5c8e67e301e432324e021e3914931361406fb933183d",
+ "hash_scope": "json.dumps(values.json['values'], sort_keys=True)",
+ "note": "sha256 of the 'values' array of values.json the committed figures were built from (metadata outside the array does not change it)"
+}

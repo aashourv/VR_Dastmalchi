@@ -1,0 +1,4193 @@
+{
+  "generated": "2026-11-30 20:44 UTC",
+  "generator": "scripts/build_manuscript_values.py",
+  "n_values": 465,
+  "note": "Single source of truth for every manuscript number. The manuscript reads values.tex; this JSON is the machine-readable record.",
+  "values": [
+    {
+      "name": "NParticipants",
+      "macro": "valNParticipants",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "participants",
+      "source": "design"
+    },
+    {
+      "name": "NRooms",
+      "macro": "valNRooms",
+      "raw": 8,
+      "formatted": "8",
+      "fmt": "{:.0f}",
+      "desc": "rooms in the building",
+      "source": "graph"
+    },
+    {
+      "name": "RoomDegree",
+      "macro": "valRoomDegree",
+      "raw": 3,
+      "formatted": "3",
+      "fmt": "{:.0f}",
+      "desc": "degree of every room",
+      "source": "graph"
+    },
+    {
+      "name": "NEdges",
+      "macro": "valNEdges",
+      "raw": 12,
+      "formatted": "12",
+      "fmt": "{:.0f}",
+      "desc": "total edges",
+      "source": "graph"
+    },
+    {
+      "name": "NWithinEdges",
+      "macro": "valNWithinEdges",
+      "raw": 10,
+      "formatted": "10",
+      "fmt": "{:.0f}",
+      "desc": "within-wing edges",
+      "source": "graph"
+    },
+    {
+      "name": "NBridges",
+      "macro": "valNBridges",
+      "raw": 2,
+      "formatted": "2",
+      "fmt": "{:.0f}",
+      "desc": "cross-wing bridges",
+      "source": "graph"
+    },
+    {
+      "name": "DklVR",
+      "macro": "valDklVR",
+      "raw": 0.6175725515017166,
+      "formatted": "0.618",
+      "fmt": "{:.3f}",
+      "desc": "D_KL(P || P_hat) for the VR building graph",
+      "source": "SR"
+    },
+    {
+      "name": "NNullGraphs",
+      "macro": "valNNullGraphs",
+      "raw": 5000,
+      "formatted": "5000",
+      "fmt": "{:.0f}",
+      "desc": "random cubic graphs in the null",
+      "source": "SR null"
+    },
+    {
+      "name": "DklNullMean",
+      "macro": "valDklNullMean",
+      "raw": 0.7038632374263781,
+      "formatted": "0.704",
+      "fmt": "{:.3f}",
+      "desc": "mean D_KL of the null",
+      "source": "SR null"
+    },
+    {
+      "name": "DklZ",
+      "macro": "valDklZ",
+      "raw": -1.9785141476229346,
+      "formatted": "-1.98",
+      "fmt": "{:.2f}",
+      "desc": "z of VR vs the null",
+      "source": "SR null"
+    },
+    {
+      "name": "NullPctBelow",
+      "macro": "valNullPctBelow",
+      "raw": 0,
+      "formatted": "0",
+      "fmt": "{:.0f}",
+      "desc": "% of null below VR",
+      "source": "SR null"
+    },
+    {
+      "name": "NullPctIso",
+      "macro": "valNullPctIso",
+      "raw": 17.119999999999997,
+      "formatted": "17.1",
+      "fmt": "{:.1f}",
+      "desc": "% of null isomorphic to VR",
+      "source": "SR null"
+    },
+    {
+      "name": "NullPctAbove",
+      "macro": "valNullPctAbove",
+      "raw": 82.88,
+      "formatted": "82.9",
+      "fmt": "{:.1f}",
+      "desc": "% of null above VR",
+      "source": "SR null"
+    },
+    {
+      "name": "SurpWithin",
+      "macro": "valSurpWithin",
+      "raw": 1.6741608319374386,
+      "formatted": "1.674",
+      "fmt": "{:.3f}",
+      "desc": "within-wing mean surprisal (nats)",
+      "source": "SR"
+    },
+    {
+      "name": "SurpCross",
+      "macro": "valSurpCross",
+      "raw": 1.9263048813473254,
+      "formatted": "1.926",
+      "fmt": "{:.3f}",
+      "desc": "cross-wing mean surprisal (nats)",
+      "source": "SR"
+    },
+    {
+      "name": "SurpBoundaryCost",
+      "macro": "valSurpBoundaryCost",
+      "raw": 0.2521440494098868,
+      "formatted": "0.25",
+      "fmt": "{:.2f}",
+      "desc": "boundary cost (nats)",
+      "source": "SR"
+    },
+    {
+      "name": "TopoKEightDiff",
+      "macro": "valTopoKEightDiff",
+      "raw": 4.440892098500626e-16,
+      "formatted": "0.00",
+      "fmt": "{:.2f}",
+      "desc": "K8 within-vs-cross differential (nats)",
+      "source": "SR on alternative topology"
+    },
+    {
+      "name": "TopoCycleDiff",
+      "macro": "valTopoCycleDiff",
+      "raw": 2.220446049250313e-16,
+      "formatted": "0.00",
+      "fmt": "{:.2f}",
+      "desc": "cycle within-vs-cross differential (nats)",
+      "source": "SR on alternative topology"
+    },
+    {
+      "name": "SurpWithinShort",
+      "macro": "valSurpWithinShort",
+      "raw": 1.6741608319374386,
+      "formatted": "1.67",
+      "fmt": "{:.2f}",
+      "desc": "within-wing surprisal, 2dp (load map)",
+      "source": "SR"
+    },
+    {
+      "name": "SurpCrossShort",
+      "macro": "valSurpCrossShort",
+      "raw": 1.9263048813473254,
+      "formatted": "1.93",
+      "fmt": "{:.2f}",
+      "desc": "cross-wing surprisal, 2dp (load map)",
+      "source": "SR"
+    },
+    {
+      "name": "RplanN",
+      "macro": "valRplanN",
+      "raw": 80788,
+      "formatted": "80788",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN corpus size",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNValid",
+      "macro": "valRplanNValid",
+      "raw": 80741,
+      "formatted": "80741",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanPct",
+      "macro": "valRplanPct",
+      "raw": 99.87614718668335,
+      "formatted": "99.9",
+      "fmt": "{:.1f}",
+      "desc": "VR percentile within RPLAN",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedian",
+      "macro": "valRplanMedian",
+      "raw": 0.48973232827297464,
+      "formatted": "0.490",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanIQRlo",
+      "macro": "valRplanIQRlo",
+      "raw": 0.4527535122379756,
+      "formatted": "0.453",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN D_KL IQR lower",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanIQRhi",
+      "macro": "valRplanIQRhi",
+      "raw": 0.5123027507478175,
+      "formatted": "0.512",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN D_KL IQR upper",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedRFour",
+      "macro": "valRplanMedRFour",
+      "raw": 0.45605739532989154,
+      "formatted": "0.456",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL, 4-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNRFour",
+      "macro": "valRplanNRFour",
+      "raw": 254,
+      "formatted": "254",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 4-room plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedRFive",
+      "macro": "valRplanMedRFive",
+      "raw": 0.443852605302267,
+      "formatted": "0.444",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL, 5-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNRFive",
+      "macro": "valRplanNRFive",
+      "raw": 5787,
+      "formatted": "5787",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 5-room plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedRSix",
+      "macro": "valRplanMedRSix",
+      "raw": 0.4683728531809486,
+      "formatted": "0.468",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL, 6-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNRSix",
+      "macro": "valRplanNRSix",
+      "raw": 25096,
+      "formatted": "25096",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 6-room plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedRSeven",
+      "macro": "valRplanMedRSeven",
+      "raw": 0.49545215200953163,
+      "formatted": "0.495",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL, 7-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNRSeven",
+      "macro": "valRplanNRSeven",
+      "raw": 29258,
+      "formatted": "29258",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 7-room plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedREight",
+      "macro": "valRplanMedREight",
+      "raw": 0.5200250510016323,
+      "formatted": "0.520",
+      "fmt": "{:.3f}",
+      "desc": "RPLAN median D_KL, 8-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanNREight",
+      "macro": "valRplanNREight",
+      "raw": 20346,
+      "formatted": "20346",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 8-room plans with valid D_KL",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanEightRoomAbove",
+      "macro": "valRplanEightRoomAbove",
+      "raw": 22,
+      "formatted": "22",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 8-room plans above the VR graph",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedEtaLo",
+      "macro": "valRplanMedEtaLo",
+      "raw": 0.2921824823973579,
+      "formatted": "0.29",
+      "fmt": "{:.2f}",
+      "desc": "RPLAN median D_KL at sweep endpoint",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanMedEtaHi",
+      "macro": "valRplanMedEtaHi",
+      "raw": 0.613742009807128,
+      "formatted": "0.61",
+      "fmt": "{:.2f}",
+      "desc": "RPLAN median D_KL at sweep endpoint",
+      "source": "RPLAN"
+    },
+    {
+      "name": "WelchChronoT",
+      "macro": "valWelchChronoT",
+      "raw": -1.344817086357427,
+      "formatted": "-1.34",
+      "fmt": "{:.2f}",
+      "desc": "Welch t, chrono learning slopes",
+      "source": "per-subject OLS + Welch t"
+    },
+    {
+      "name": "WelchChronoDf",
+      "macro": "valWelchChronoDf",
+      "raw": 31.921995486860233,
+      "formatted": "31.9",
+      "fmt": "{:.1f}",
+      "desc": "Welch df",
+      "source": "Welch t"
+    },
+    {
+      "name": "WelchChronoP",
+      "macro": "valWelchChronoP",
+      "raw": 0.1881620724997984,
+      "formatted": "0.19",
+      "fmt": "{:.2f}",
+      "desc": "Welch p",
+      "source": "Welch t"
+    },
+    {
+      "name": "WingBetaMain",
+      "macro": "valWingBetaMain",
+      "raw": -0.023956242588115354,
+      "formatted": "-0.024",
+      "fmt": "{:.3f}",
+      "desc": "wing x condition beta (LMM-RI)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingPMain",
+      "macro": "valWingPMain",
+      "raw": 5.4029565842942735e-06,
+      "formatted": "5.4 \\times 10^{-6}",
+      "fmt": "p-value",
+      "desc": "wing x condition p (LMM-RI)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingCIlo",
+      "macro": "valWingCIlo",
+      "raw": -0.034279067598246137,
+      "formatted": "-0.034",
+      "fmt": "{:.3f}",
+      "desc": "wing beta 95% CI low",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingCIhi",
+      "macro": "valWingCIhi",
+      "raw": -0.01363341757798457,
+      "formatted": "-0.014",
+      "fmt": "{:.3f}",
+      "desc": "wing beta 95% CI high",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "ChronoTrialBeta",
+      "macro": "valChronoTrialBeta",
+      "raw": -0.010972740727529871,
+      "formatted": "-0.0110",
+      "fmt": "{:.4f}",
+      "desc": "chronological-trial beta (primary wing model)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "ChronoTrialP",
+      "macro": "valChronoTrialP",
+      "raw": 0.003339005808376854,
+      "formatted": "0.003",
+      "fmt": "{:.3f}",
+      "desc": "chronological-trial p (primary wing model)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingTrialUnstrucBeta",
+      "macro": "valWingTrialUnstrucBeta",
+      "raw": -0.0006865407699577865,
+      "formatted": "-0.0007",
+      "fmt": "{:.4f}",
+      "desc": "within-wing-trial slope, Unstructured reference (primary wing model)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingTrialUnstrucP",
+      "macro": "valWingTrialUnstrucP",
+      "raw": 0.8962007147187967,
+      "formatted": "0.896",
+      "fmt": "{:.3f}",
+      "desc": "within-wing-trial slope p, Unstructured reference",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "CondMainBeta",
+      "macro": "valCondMainBeta",
+      "raw": 0.234586342819114,
+      "formatted": "0.235",
+      "fmt": "{:.3f}",
+      "desc": "condition main effect beta (primary wing model)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "CondMainP",
+      "macro": "valCondMainP",
+      "raw": 0.0037844131296683177,
+      "formatted": "0.004",
+      "fmt": "{:.3f}",
+      "desc": "condition main effect p (primary wing model)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingBetaRS",
+      "macro": "valWingBetaRS",
+      "raw": -0.027698278645957697,
+      "formatted": "-0.028",
+      "fmt": "{:.3f}",
+      "desc": "wing beta (LMM random-slope)",
+      "source": "LMM random-slope"
+    },
+    {
+      "name": "WingBetaGEE",
+      "macro": "valWingBetaGEE",
+      "raw": -0.023954749818990484,
+      "formatted": "-0.024",
+      "fmt": "{:.3f}",
+      "desc": "wing beta (GEE)",
+      "source": "GEE exchangeable"
+    },
+    {
+      "name": "WingBetaOLS",
+      "macro": "valWingBetaOLS",
+      "raw": -0.022479361951316605,
+      "formatted": "-0.022",
+      "fmt": "{:.3f}",
+      "desc": "wing beta (OLS cluster-robust)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "WingPOLS",
+      "macro": "valWingPOLS",
+      "raw": 0.002751290261587032,
+      "formatted": "0.003",
+      "fmt": "{:.3f}",
+      "desc": "wing p (OLS cluster-robust)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "WingPperm",
+      "macro": "valWingPperm",
+      "raw": 0.0024987506246876563,
+      "formatted": "0.002",
+      "fmt": "{:.3f}",
+      "desc": "wing permutation p",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "WingBeyondPct",
+      "macro": "valWingBeyondPct",
+      "raw": 99.8,
+      "formatted": "99.8",
+      "fmt": "{:.1f}",
+      "desc": "wing beta beyond X% of permutations",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "WingQuadBeta",
+      "macro": "valWingQuadBeta",
+      "raw": 0.001733870302968397,
+      "formatted": "0.0017",
+      "fmt": "{:.4f}",
+      "desc": "quadratic curvature beta",
+      "source": "LMM quadratic"
+    },
+    {
+      "name": "WingQuadP",
+      "macro": "valWingQuadP",
+      "raw": 0.013827746404852709,
+      "formatted": "0.014",
+      "fmt": "{:.3f}",
+      "desc": "quadratic curvature p",
+      "source": "LMM quadratic"
+    },
+    {
+      "name": "WingCohenD",
+      "macro": "valWingCohenD",
+      "raw": -0.8410505645834168,
+      "formatted": "-0.84",
+      "fmt": "{:.2f}",
+      "desc": "Cohen's d, wing slopes",
+      "source": "Cohen's d"
+    },
+    {
+      "name": "WingMWP",
+      "macro": "valWingMWP",
+      "raw": 0.012707206671081281,
+      "formatted": "0.013",
+      "fmt": "{:.3f}",
+      "desc": "wing Mann-Whitney two-sided p",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "WingBetaExclLocked",
+      "macro": "valWingBetaExclLocked",
+      "raw": -0.022813599087924796,
+      "formatted": "-0.023",
+      "fmt": "{:.3f}",
+      "desc": "wing beta excluding wing-locked subjects",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "WingPExclLocked",
+      "macro": "valWingPExclLocked",
+      "raw": 7.4937203800184e-05,
+      "formatted": "7.5 \\times 10^{-5}",
+      "fmt": "p-value",
+      "desc": "wing p excluding wing-locked subjects",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "IndRStruc",
+      "macro": "valIndRStruc",
+      "raw": -0.2921314223226163,
+      "formatted": "-0.29",
+      "fmt": "{:.2f}",
+      "desc": "r: cross-wing vs slope (Structured)",
+      "source": "Pearson r"
+    },
+    {
+      "name": "IndNStruc",
+      "macro": "valIndNStruc",
+      "raw": 18,
+      "formatted": "18",
+      "fmt": "{:.0f}",
+      "desc": "n Structured (individual diffs)",
+      "source": "Pearson r"
+    },
+    {
+      "name": "IndRUnstruc",
+      "macro": "valIndRUnstruc",
+      "raw": 0.1677045933375495,
+      "formatted": "0.17",
+      "fmt": "{:.2f}",
+      "desc": "r: cross-wing vs slope (Unstructured)",
+      "source": "Pearson r"
+    },
+    {
+      "name": "IndFastCross",
+      "macro": "valIndFastCross",
+      "raw": 11.666666666666666,
+      "formatted": "11.7",
+      "fmt": "{:.1f}",
+      "desc": "9 fastest: mean cross-wing count",
+      "source": "median split"
+    },
+    {
+      "name": "IndSlowCross",
+      "macro": "valIndSlowCross",
+      "raw": 9.666666666666666,
+      "formatted": "9.7",
+      "fmt": "{:.1f}",
+      "desc": "9 slowest: mean cross-wing count",
+      "source": "median split"
+    },
+    {
+      "name": "IndCohenD",
+      "macro": "valIndCohenD",
+      "raw": 0.49424165057217234,
+      "formatted": "0.49",
+      "fmt": "{:.2f}",
+      "desc": "Cohen's d, fast vs slow",
+      "source": "Cohen's d"
+    },
+    {
+      "name": "IndFastSlowP",
+      "macro": "valIndFastSlowP",
+      "raw": 0.3100860555517198,
+      "formatted": "0.31",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, fast vs slow cross-wing counts",
+      "source": "Welch t"
+    },
+    {
+      "name": "IndNFast",
+      "macro": "valIndNFast",
+      "raw": 9,
+      "formatted": "9",
+      "fmt": "{:.0f}",
+      "desc": "Structured fast learners (median split)",
+      "source": "median split"
+    },
+    {
+      "name": "IndNSlow",
+      "macro": "valIndNSlow",
+      "raw": 9,
+      "formatted": "9",
+      "fmt": "{:.0f}",
+      "desc": "Structured slow learners (median split)",
+      "source": "median split"
+    },
+    {
+      "name": "SwitchStrucStay",
+      "macro": "valSwitchStrucStay",
+      "raw": 3.8138059753521127,
+      "formatted": "3.81",
+      "fmt": "{:.2f}",
+      "desc": "Structured stay time (s)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchStrucSwitch",
+      "macro": "valSwitchStrucSwitch",
+      "raw": 4.422050041666667,
+      "formatted": "4.42",
+      "fmt": "{:.2f}",
+      "desc": "Structured switch time (s)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchStrucPct",
+      "macro": "valSwitchStrucPct",
+      "raw": 15.94847955678704,
+      "formatted": "16",
+      "fmt": "{:.0f}",
+      "desc": "Structured switch cost (%)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchUnstrucStay",
+      "macro": "valSwitchUnstrucStay",
+      "raw": 3.9257471848484844,
+      "formatted": "3.93",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured stay time (s)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchUnstrucSwitch",
+      "macro": "valSwitchUnstrucSwitch",
+      "raw": 3.417880679389313,
+      "formatted": "3.42",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured switch time (s)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchUnstrucPct",
+      "macro": "valSwitchUnstrucPct",
+      "raw": -12.936811301025555,
+      "formatted": "-13",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured switch cost (%)",
+      "source": "group means"
+    },
+    {
+      "name": "SwitchBetaMain",
+      "macro": "valSwitchBetaMain",
+      "raw": 0.1964966682891114,
+      "formatted": "0.196",
+      "fmt": "{:.3f}",
+      "desc": "switch x condition beta (LMM-RI)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchPMain",
+      "macro": "valSwitchPMain",
+      "raw": 0.00526493059031839,
+      "formatted": "0.005",
+      "fmt": "{:.3f}",
+      "desc": "switch x condition p (LMM-RI)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchBetaRS",
+      "macro": "valSwitchBetaRS",
+      "raw": 0.21878992020331223,
+      "formatted": "0.219",
+      "fmt": "{:.3f}",
+      "desc": "switch beta (LMM random-slope)",
+      "source": "LMM random-slope"
+    },
+    {
+      "name": "SwitchBetaGEE",
+      "macro": "valSwitchBetaGEE",
+      "raw": 0.19861226633812948,
+      "formatted": "0.199",
+      "fmt": "{:.3f}",
+      "desc": "switch beta (GEE)",
+      "source": "GEE exchangeable"
+    },
+    {
+      "name": "SwitchPperm",
+      "macro": "valSwitchPperm",
+      "raw": 0.025987006496751622,
+      "formatted": "0.026",
+      "fmt": "{:.3f}",
+      "desc": "switch permutation p",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "SwitchBeyondPct",
+      "macro": "valSwitchBeyondPct",
+      "raw": 97.45,
+      "formatted": "97.5",
+      "fmt": "{:.1f}",
+      "desc": "switch beta percentile within permutation null",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "SwitchCohenD",
+      "macro": "valSwitchCohenD",
+      "raw": 0.3958909523345277,
+      "formatted": "0.40",
+      "fmt": "{:.2f}",
+      "desc": "Cohen's d, switch cost",
+      "source": "Cohen's d"
+    },
+    {
+      "name": "SwitchCostWelchP",
+      "macro": "valSwitchCostWelchP",
+      "raw": 0.243956650599332,
+      "formatted": "0.244",
+      "fmt": "{:.3f}",
+      "desc": "Welch p, per-subject switch cost Structured vs Unstructured",
+      "source": "Welch t"
+    },
+    {
+      "name": "SwitchWingTrialBeta",
+      "macro": "valSwitchWingTrialBeta",
+      "raw": -0.02165538647123494,
+      "formatted": "-0.0217",
+      "fmt": "{:.4f}",
+      "desc": "within-wing-trial beta in the switch model",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchWingTrialP",
+      "macro": "valSwitchWingTrialP",
+      "raw": 8.861479939085137e-16,
+      "formatted": "8.9 \\times 10^{-16}",
+      "fmt": "p-value",
+      "desc": "within-wing-trial p in the switch model",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchBaseBeta",
+      "macro": "valSwitchBaseBeta",
+      "raw": -0.15433409963971606,
+      "formatted": "-0.154",
+      "fmt": "{:.3f}",
+      "desc": "switch main effect (Unstructured reference) in the switch model",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchBaseP",
+      "macro": "valSwitchBaseP",
+      "raw": 0.00372503055225498,
+      "formatted": "0.004",
+      "fmt": "{:.3f}",
+      "desc": "switch main effect p (Unstructured reference)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchCondMainBeta",
+      "macro": "valSwitchCondMainBeta",
+      "raw": -0.0500119303360302,
+      "formatted": "-0.050",
+      "fmt": "{:.3f}",
+      "desc": "condition main effect in the switch model",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchCondMainP",
+      "macro": "valSwitchCondMainP",
+      "raw": 0.4757267916367306,
+      "formatted": "0.476",
+      "fmt": "{:.3f}",
+      "desc": "condition main effect p in the switch model",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchBetaExclLocked",
+      "macro": "valSwitchBetaExclLocked",
+      "raw": 0.18900105468954895,
+      "formatted": "0.189",
+      "fmt": "{:.3f}",
+      "desc": "switch beta excl wing-locked",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "SwitchPExclLocked",
+      "macro": "valSwitchPExclLocked",
+      "raw": 0.007552070147552102,
+      "formatted": "0.008",
+      "fmt": "{:.3f}",
+      "desc": "switch p excl wing-locked",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "BdyStrucCross",
+      "macro": "valBdyStrucCross",
+      "raw": 4.186035,
+      "formatted": "4.19",
+      "fmt": "{:.2f}",
+      "desc": "Structured cross-wing median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyStrucWithin",
+      "macro": "valBdyStrucWithin",
+      "raw": 3.3061445000000003,
+      "formatted": "3.31",
+      "fmt": "{:.2f}",
+      "desc": "Structured within-wing median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyStrucCost",
+      "macro": "valBdyStrucCost",
+      "raw": 0.8798905000000001,
+      "formatted": "0.88",
+      "fmt": "{:.2f}",
+      "desc": "Structured boundary cost (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyStrucCrossN",
+      "macro": "valBdyStrucCrossN",
+      "raw": 106,
+      "formatted": "106",
+      "fmt": "{:.0f}",
+      "desc": "Structured boundary-room fires entered via a cross-wing edge",
+      "source": "counts"
+    },
+    {
+      "name": "BdyStrucWithinN",
+      "macro": "valBdyStrucWithinN",
+      "raw": 144,
+      "formatted": "144",
+      "fmt": "{:.0f}",
+      "desc": "Structured boundary-room fires entered via a within-wing edge",
+      "source": "counts"
+    },
+    {
+      "name": "BdyMWP",
+      "macro": "valBdyMWP",
+      "raw": 0.01208850117601458,
+      "formatted": "0.012",
+      "fmt": "{:.3f}",
+      "desc": "boundary Mann-Whitney p (Structured)",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "BdyUnstrucCross",
+      "macro": "valBdyUnstrucCross",
+      "raw": 2.591858,
+      "formatted": "2.59",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured cross-wing median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyUnstrucWithin",
+      "macro": "valBdyUnstrucWithin",
+      "raw": 3.0555575,
+      "formatted": "3.06",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured within-wing median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyUnstrucCost",
+      "macro": "valBdyUnstrucCost",
+      "raw": -0.4636994999999997,
+      "formatted": "-0.46",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured boundary cost (s)",
+      "source": "medians"
+    },
+    {
+      "name": "BdyUnstrucCrossN",
+      "macro": "valBdyUnstrucCrossN",
+      "raw": 75,
+      "formatted": "75",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured boundary-room fires entered via a cross-wing edge",
+      "source": "counts"
+    },
+    {
+      "name": "BdyUnstrucWithinN",
+      "macro": "valBdyUnstrucWithinN",
+      "raw": 146,
+      "formatted": "146",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured boundary-room fires entered via a within-wing edge",
+      "source": "counts"
+    },
+    {
+      "name": "BdyUnstrucMWP",
+      "macro": "valBdyUnstrucMWP",
+      "raw": 0.0406189573566612,
+      "formatted": "0.041",
+      "fmt": "{:.3f}",
+      "desc": "boundary Mann-Whitney p (Unstructured)",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "BdyBeta",
+      "macro": "valBdyBeta",
+      "raw": 0.2734830015816454,
+      "formatted": "0.273",
+      "fmt": "{:.3f}",
+      "desc": "boundary cross x cond beta",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "BdyP",
+      "macro": "valBdyP",
+      "raw": 0.0055871355939032625,
+      "formatted": "0.006",
+      "fmt": "{:.3f}",
+      "desc": "boundary cross x cond p",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "BdyNFires",
+      "macro": "valBdyNFires",
+      "raw": 471,
+      "formatted": "471",
+      "fmt": "{:.0f}",
+      "desc": "boundary-room fires (n)",
+      "source": "filter"
+    },
+    {
+      "name": "BdyNStruc",
+      "macro": "valBdyNStruc",
+      "raw": 250,
+      "formatted": "250",
+      "fmt": "{:.0f}",
+      "desc": "boundary fires, Structured",
+      "source": "filter"
+    },
+    {
+      "name": "BdyNUnstruc",
+      "macro": "valBdyNUnstruc",
+      "raw": 221,
+      "formatted": "221",
+      "fmt": "{:.0f}",
+      "desc": "boundary fires, Unstructured",
+      "source": "filter"
+    },
+    {
+      "name": "SurpTimeStrucRs",
+      "macro": "valSurpTimeStrucRs",
+      "raw": 0.09485246173680835,
+      "formatted": "0.095",
+      "fmt": "{:.3f}",
+      "desc": "Structured surprisal-time Spearman r_s",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "SurpTimeStrucP",
+      "macro": "valSurpTimeStrucP",
+      "raw": 0.038169891980846374,
+      "formatted": "0.038",
+      "fmt": "p-value",
+      "desc": "Structured surprisal-time p",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "SurpTimeUnstrucRs",
+      "macro": "valSurpTimeUnstrucRs",
+      "raw": -0.17180836164087984,
+      "formatted": "-0.172",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured surprisal-time Spearman r_s",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "SurpTimeUnstrucP",
+      "macro": "valSurpTimeUnstrucP",
+      "raw": 0.00018207970279006334,
+      "formatted": "0.0002",
+      "fmt": "p-value",
+      "desc": "Unstructured surprisal-time p",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "SurpTimeSubjMeanStruc",
+      "macro": "valSurpTimeSubjMeanStruc",
+      "raw": 0.07119989218569385,
+      "formatted": "0.07",
+      "fmt": "{:.2f}",
+      "desc": "mean per-subject surprisal-time r_s, Structured",
+      "source": "per-subject Spearman"
+    },
+    {
+      "name": "SurpTimeSubjMeanUnstruc",
+      "macro": "valSurpTimeSubjMeanUnstruc",
+      "raw": -0.13506431732888557,
+      "formatted": "-0.14",
+      "fmt": "{:.2f}",
+      "desc": "mean per-subject surprisal-time r_s, Unstructured",
+      "source": "per-subject Spearman"
+    },
+    {
+      "name": "SurpTimeSubjT",
+      "macro": "valSurpTimeSubjT",
+      "raw": 2.948782963169389,
+      "formatted": "2.95",
+      "fmt": "{:.2f}",
+      "desc": "Welch t, per-subject r_s Structured vs Unstructured",
+      "source": "Welch t"
+    },
+    {
+      "name": "SurpTimeSubjP",
+      "macro": "valSurpTimeSubjP",
+      "raw": 0.00660124121337786,
+      "formatted": "0.007",
+      "fmt": "{:.3f}",
+      "desc": "Welch p, per-subject r_s Structured vs Unstructured",
+      "source": "Welch t"
+    },
+    {
+      "name": "SurpTimeSubjNStruc",
+      "macro": "valSurpTimeSubjNStruc",
+      "raw": 18,
+      "formatted": "18",
+      "fmt": "{:.0f}",
+      "desc": "Structured subjects in the per-subject r_s contrast",
+      "source": "per-subject Spearman"
+    },
+    {
+      "name": "SurpTimeSubjNUnstruc",
+      "macro": "valSurpTimeSubjNUnstruc",
+      "raw": 17,
+      "formatted": "17",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured subjects in the per-subject r_s contrast",
+      "source": "per-subject Spearman"
+    },
+    {
+      "name": "CrossAllBeta",
+      "macro": "valCrossAllBeta",
+      "raw": 0.33115244596730925,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "cross x cond beta on all direct-edge fires (no room FE)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "CrossAllP",
+      "macro": "valCrossAllP",
+      "raw": 0.00020099565841596613,
+      "formatted": "0.0002",
+      "fmt": "p-value",
+      "desc": "cross x cond p on all direct-edge fires (no room FE)",
+      "source": "LMM random-intercept"
+    },
+    {
+      "name": "CrossFEUnstrucBeta",
+      "macro": "valCrossFEUnstrucBeta",
+      "raw": -0.09366137885528632,
+      "formatted": "-0.09",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured cross | room-FE beta",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "CrossFEUnstrucP",
+      "macro": "valCrossFEUnstrucP",
+      "raw": 0.18231906334014125,
+      "formatted": "0.18",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured cross | room-FE p",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "CrossFEStrucBeta",
+      "macro": "valCrossFEStrucBeta",
+      "raw": 0.13743829166397697,
+      "formatted": "0.14",
+      "fmt": "{:.2f}",
+      "desc": "Structured cross | room-FE beta",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "CrossFEStrucP",
+      "macro": "valCrossFEStrucP",
+      "raw": 0.04209506769488122,
+      "formatted": "0.04",
+      "fmt": "{:.2f}",
+      "desc": "Structured cross | room-FE p",
+      "source": "LMM + room FE"
+    },
+    {
+      "name": "TauStruc",
+      "macro": "valTauStruc",
+      "raw": 15.276800378910565,
+      "formatted": "15",
+      "fmt": "{:.0f}",
+      "desc": "Structured learning time constant (fires)",
+      "source": "exponential fit"
+    },
+    {
+      "name": "AsymptoteStruc",
+      "macro": "valAsymptoteStruc",
+      "raw": 2.1999860990915314,
+      "formatted": "2.20",
+      "fmt": "{:.2f}",
+      "desc": "Structured learning asymptote (s)",
+      "source": "exponential fit"
+    },
+    {
+      "name": "TauUnstruc",
+      "macro": "valTauUnstruc",
+      "raw": 1.7809987925220934,
+      "formatted": "2",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured learning time constant (fires)",
+      "source": "exponential fit"
+    },
+    {
+      "name": "AsymptoteUnstruc",
+      "macro": "valAsymptoteUnstruc",
+      "raw": 3.2063991607667925,
+      "formatted": "3.21",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured learning asymptote (s)",
+      "source": "exponential fit"
+    },
+    {
+      "name": "TauStrucCIlo",
+      "macro": "valTauStrucCIlo",
+      "raw": 5.285004875376052,
+      "formatted": "5",
+      "fmt": "{:.0f}",
+      "desc": "Struc tau bootstrap 95% CI low (fires)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "TauStrucCIhi",
+      "macro": "valTauStrucCIhi",
+      "raw": 45.64584484625146,
+      "formatted": "46",
+      "fmt": "{:.0f}",
+      "desc": "Struc tau bootstrap 95% CI high (fires)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "TauUnstrucCIlo",
+      "macro": "valTauUnstrucCIlo",
+      "raw": 0.5000000000000001,
+      "formatted": "1",
+      "fmt": "{:.0f}",
+      "desc": "Unstruc tau bootstrap 95% CI low (fires)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "TauUnstrucCIhi",
+      "macro": "valTauUnstrucCIhi",
+      "raw": 7.066163006471944,
+      "formatted": "7",
+      "fmt": "{:.0f}",
+      "desc": "Unstruc tau bootstrap 95% CI high (fires)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "AsymptoteDiffCIlo",
+      "macro": "valAsymptoteDiffCIlo",
+      "raw": -3.307835773600698,
+      "formatted": "-3.3",
+      "fmt": "{:.1f}",
+      "desc": "Structured-minus-Unstructured floor, bootstrap 95% CI low (s)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "AsymptoteDiffCIhi",
+      "macro": "valAsymptoteDiffCIhi",
+      "raw": 0.11227154643821095,
+      "formatted": "0.1",
+      "fmt": "{:.1f}",
+      "desc": "Structured-minus-Unstructured floor, bootstrap 95% CI high (s)",
+      "source": "subject bootstrap"
+    },
+    {
+      "name": "HabitStrucCross",
+      "macro": "valHabitStrucCross",
+      "raw": 1.746031746031746,
+      "formatted": "1.75",
+      "fmt": "{:.2f}",
+      "desc": "Structured cross-wing mean n_obj",
+      "source": "group means"
+    },
+    {
+      "name": "HabitStrucWithin",
+      "macro": "valHabitStrucWithin",
+      "raw": 1.9639639639639639,
+      "formatted": "1.96",
+      "fmt": "{:.2f}",
+      "desc": "Structured within-wing mean n_obj",
+      "source": "group means"
+    },
+    {
+      "name": "HabitStrucCrossN",
+      "macro": "valHabitStrucCrossN",
+      "raw": 63,
+      "formatted": "63",
+      "fmt": "{:.0f}",
+      "desc": "Structured cross-wing annotated fires",
+      "source": "counts"
+    },
+    {
+      "name": "HabitStrucWithinN",
+      "macro": "valHabitStrucWithinN",
+      "raw": 222,
+      "formatted": "222",
+      "fmt": "{:.0f}",
+      "desc": "Structured within-wing annotated fires",
+      "source": "counts"
+    },
+    {
+      "name": "HabitStrucP",
+      "macro": "valHabitStrucP",
+      "raw": 0.4938354394447577,
+      "formatted": "0.49",
+      "fmt": "{:.2f}",
+      "desc": "Structured habit Mann-Whitney p",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "HabitCrossPct",
+      "macro": "valHabitCrossPct",
+      "raw": 47.61904761904761,
+      "formatted": "47.6",
+      "fmt": "{:.1f}",
+      "desc": "% cross with n_obj>=2",
+      "source": "group proportions"
+    },
+    {
+      "name": "HabitWithinPct",
+      "macro": "valHabitWithinPct",
+      "raw": 50.45045045045045,
+      "formatted": "50.5",
+      "fmt": "{:.1f}",
+      "desc": "% within with n_obj>=2",
+      "source": "group proportions"
+    },
+    {
+      "name": "HabitUnstrucCross",
+      "macro": "valHabitUnstrucCross",
+      "raw": 1.5185185185185186,
+      "formatted": "1.52",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured cross-wing mean n_obj",
+      "source": "group means"
+    },
+    {
+      "name": "HabitUnstrucWithin",
+      "macro": "valHabitUnstrucWithin",
+      "raw": 1.6791044776119404,
+      "formatted": "1.68",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured within-wing mean n_obj",
+      "source": "group means"
+    },
+    {
+      "name": "HabitUnstrucCrossN",
+      "macro": "valHabitUnstrucCrossN",
+      "raw": 54,
+      "formatted": "54",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured cross-wing annotated fires",
+      "source": "counts"
+    },
+    {
+      "name": "HabitUnstrucWithinN",
+      "macro": "valHabitUnstrucWithinN",
+      "raw": 268,
+      "formatted": "268",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured within-wing annotated fires",
+      "source": "counts"
+    },
+    {
+      "name": "HabitUnstrucP",
+      "macro": "valHabitUnstrucP",
+      "raw": 0.034606976023453084,
+      "formatted": "0.035",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured habit Mann-Whitney p",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "MfptInterior",
+      "macro": "valMfptInterior",
+      "raw": 7.4999999999999964,
+      "formatted": "7.5",
+      "fmt": "{:.1f}",
+      "desc": "MFPT interior rooms (steps)",
+      "source": "MFPT"
+    },
+    {
+      "name": "MfptBoundary",
+      "macro": "valMfptBoundary",
+      "raw": 5.999999999999997,
+      "formatted": "6.0",
+      "fmt": "{:.1f}",
+      "desc": "MFPT boundary rooms (steps)",
+      "source": "MFPT"
+    },
+    {
+      "name": "MfptMean",
+      "macro": "valMfptMean",
+      "raw": 6.749999999999997,
+      "formatted": "6.75",
+      "fmt": "{:.2f}",
+      "desc": "MFPT graph-wide mean (steps)",
+      "source": "MFPT"
+    },
+    {
+      "name": "SameWingRWOne",
+      "macro": "valSameWingRWOne",
+      "raw": 0.8333333333333333,
+      "formatted": "0.83",
+      "fmt": "{:.2f}",
+      "desc": "P(same wing) after ONE random-walk step (edge fraction 10/12)",
+      "source": "random walk"
+    },
+    {
+      "name": "SameWingRW",
+      "macro": "valSameWingRW",
+      "raw": 0.6028806584362139,
+      "formatted": "0.60",
+      "fmt": "{:.2f}",
+      "desc": "P(same wing) after FIVE random-walk steps (the fire schedule)",
+      "source": "random walk"
+    },
+    {
+      "name": "FireSpacingMean",
+      "macro": "valFireSpacingMean",
+      "raw": 4.718032786885246,
+      "formatted": "4.7",
+      "fmt": "{:.1f}",
+      "desc": "mean room-visit spacing between consecutive fires",
+      "source": "room sequences"
+    },
+    {
+      "name": "SameWingStruc",
+      "macro": "valSameWingStruc",
+      "raw": 0.585717679953791,
+      "formatted": "0.59",
+      "fmt": "{:.2f}",
+      "desc": "empirical P(same wing), Structured",
+      "source": "empirical"
+    },
+    {
+      "name": "SameWingUnstruc",
+      "macro": "valSameWingUnstruc",
+      "raw": 0.7152391468161828,
+      "formatted": "0.72",
+      "fmt": "{:.2f}",
+      "desc": "empirical P(same wing), Unstructured",
+      "source": "empirical"
+    },
+    {
+      "name": "SameWingT",
+      "macro": "valSameWingT",
+      "raw": -2.255929660623358,
+      "formatted": "-2.26",
+      "fmt": "{:.2f}",
+      "desc": "Welch t, wing mixing",
+      "source": "Welch t"
+    },
+    {
+      "name": "SameWingP",
+      "macro": "valSameWingP",
+      "raw": 0.03084839226740442,
+      "formatted": "0.031",
+      "fmt": "{:.3f}",
+      "desc": "Welch p, wing mixing",
+      "source": "Welch t"
+    },
+    {
+      "name": "SameWingStrucVsRWp",
+      "macro": "valSameWingStrucVsRWp",
+      "raw": 0.6735238492794906,
+      "formatted": "0.67",
+      "fmt": "{:.2f}",
+      "desc": "Structured P(same wing) vs 5-step random walk, one-sample t p",
+      "source": "one-sample t"
+    },
+    {
+      "name": "SameWingUnstrucVsRWp",
+      "macro": "valSameWingUnstrucVsRWp",
+      "raw": 0.014822659467785727,
+      "formatted": "0.015",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured P(same wing) vs 5-step random walk, one-sample t p",
+      "source": "one-sample t"
+    },
+    {
+      "name": "SameWingStrucVsRWt",
+      "macro": "valSameWingStrucVsRWt",
+      "raw": -0.42870081368777874,
+      "formatted": "-0.43",
+      "fmt": "{:.2f}",
+      "desc": "Structured vs 5-step baseline, t",
+      "source": "one-sample t"
+    },
+    {
+      "name": "SameWingUnstrucVsRWt",
+      "macro": "valSameWingUnstrucVsRWt",
+      "raw": 2.7302758242561187,
+      "formatted": "2.73",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured vs 5-step baseline, t",
+      "source": "one-sample t"
+    },
+    {
+      "name": "EquipStrucPct",
+      "macro": "valEquipStrucPct",
+      "raw": 25.94142259414226,
+      "formatted": "25.9",
+      "fmt": "{:.1f}",
+      "desc": "Structured % fires > 5 s",
+      "source": "proportions"
+    },
+    {
+      "name": "EquipUnstrucPct",
+      "macro": "valEquipUnstrucPct",
+      "raw": 21.27659574468085,
+      "formatted": "21.3",
+      "fmt": "{:.1f}",
+      "desc": "Unstructured % fires > 5 s",
+      "source": "proportions"
+    },
+    {
+      "name": "EquipChi",
+      "macro": "valEquipChi",
+      "raw": 2.6050555905368453,
+      "formatted": "2.61",
+      "fmt": "{:.2f}",
+      "desc": "chi2(1) fires > 5 s by condition (fire-level)",
+      "source": "chi-square"
+    },
+    {
+      "name": "EquipP",
+      "macro": "valEquipP",
+      "raw": 0.1065234221659634,
+      "formatted": "0.11",
+      "fmt": "{:.2f}",
+      "desc": "p, fires > 5 s by condition (fire-level)",
+      "source": "chi-square"
+    },
+    {
+      "name": "EquipNFires",
+      "macro": "valEquipNFires",
+      "raw": 948,
+      "formatted": "948",
+      "fmt": "{:.0f}",
+      "desc": "fires entering the > 5 s proxy comparison",
+      "source": "proportions"
+    },
+    {
+      "name": "EquipSubjP",
+      "macro": "valEquipSubjP",
+      "raw": 0.3098516553341639,
+      "formatted": "0.31",
+      "fmt": "{:.2f}",
+      "desc": "per-subject Welch p, fraction of fires > 5 s",
+      "source": "Welch t"
+    },
+    {
+      "name": "ObjFallNFires",
+      "macro": "valObjFallNFires",
+      "raw": 626,
+      "formatted": "626",
+      "fmt": "{:.0f}",
+      "desc": "fires with the object-fall annotation",
+      "source": "Methods"
+    },
+    {
+      "name": "ObjFallNSubj",
+      "macro": "valObjFallNSubj",
+      "raw": 23,
+      "formatted": "23",
+      "fmt": "{:.0f}",
+      "desc": "subjects with the object-fall annotation",
+      "source": "Methods"
+    },
+    {
+      "name": "ObjFallStrucPct",
+      "macro": "valObjFallStrucPct",
+      "raw": 17.78523489932886,
+      "formatted": "17.8",
+      "fmt": "{:.1f}",
+      "desc": "Structured % annotated fires flagged Obj Fall",
+      "source": "proportions"
+    },
+    {
+      "name": "ObjFallUnstrucPct",
+      "macro": "valObjFallUnstrucPct",
+      "raw": 16.463414634146343,
+      "formatted": "16.5",
+      "fmt": "{:.1f}",
+      "desc": "Unstructured % annotated fires flagged Obj Fall",
+      "source": "proportions"
+    },
+    {
+      "name": "ObjFallChi",
+      "macro": "valObjFallChi",
+      "raw": 0.11053465841851047,
+      "formatted": "0.11",
+      "fmt": "{:.2f}",
+      "desc": "chi2(1) Obj Fall by condition",
+      "source": "chi-square"
+    },
+    {
+      "name": "ObjFallP",
+      "macro": "valObjFallP",
+      "raw": 0.7395362539987365,
+      "formatted": "0.74",
+      "fmt": "{:.2f}",
+      "desc": "p, Obj Fall by condition",
+      "source": "chi-square"
+    },
+    {
+      "name": "ObjFallSubjP",
+      "macro": "valObjFallSubjP",
+      "raw": 0.6869805361283909,
+      "formatted": "0.69",
+      "fmt": "{:.2f}",
+      "desc": "per-subject Welch p, Obj Fall rate",
+      "source": "Welch t"
+    },
+    {
+      "name": "ObjFallPenalty",
+      "macro": "valObjFallPenalty",
+      "raw": 4.005220480400625,
+      "formatted": "4.0",
+      "fmt": "{:.1f}",
+      "desc": "mean extra time-to-extinguish on Obj Fall fires (s, LMM)",
+      "source": "LMM"
+    },
+    {
+      "name": "ObjFallPenaltySE",
+      "macro": "valObjFallPenaltySE",
+      "raw": 0.22859820697413116,
+      "formatted": "0.2",
+      "fmt": "{:.1f}",
+      "desc": "SE of the Obj Fall penalty (s)",
+      "source": "LMM"
+    },
+    {
+      "name": "MotorNobjPct",
+      "macro": "valMotorNobjPct",
+      "raw": 5.716921765895397,
+      "formatted": "5.7",
+      "fmt": "{:.1f}",
+      "desc": "motor % (furniture covariate)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "MotorNobjLo",
+      "macro": "valMotorNobjLo",
+      "raw": -14.366334366079236,
+      "formatted": "-14.4",
+      "fmt": "{:.1f}",
+      "desc": "motor CI low (furniture)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "MotorNobjHi",
+      "macro": "valMotorNobjHi",
+      "raw": 31.212397315672167,
+      "formatted": "31.2",
+      "fmt": "{:.1f}",
+      "desc": "motor CI high (furniture)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "MotorPathPct",
+      "macro": "valMotorPathPct",
+      "raw": -4.76710986125141,
+      "formatted": "-4.8",
+      "fmt": "{:.1f}",
+      "desc": "motor % (path length)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "MotorPathLo",
+      "macro": "valMotorPathLo",
+      "raw": -36.79515667266958,
+      "formatted": "-36.8",
+      "fmt": "{:.1f}",
+      "desc": "motor CI low (path)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "MotorPathHi",
+      "macro": "valMotorPathHi",
+      "raw": 1.9481069334708592,
+      "formatted": "1.9",
+      "fmt": "{:.1f}",
+      "desc": "motor CI high (path)",
+      "source": "covariate decomposition + bootstrap"
+    },
+    {
+      "name": "PerEdgeStrucRs",
+      "macro": "valPerEdgeStrucRs",
+      "raw": 0.3344968040028363,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "Structured per-edge Spearman r_s",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "PerEdgeUnstrucRs",
+      "macro": "valPerEdgeUnstrucRs",
+      "raw": -0.5853694070049635,
+      "formatted": "-0.59",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured per-edge Spearman r_s",
+      "source": "Spearman (snapped)"
+    },
+    {
+      "name": "FiresMean",
+      "macro": "valFiresMean",
+      "raw": 27.771428571428572,
+      "formatted": "27.8",
+      "fmt": "{:.1f}",
+      "desc": "mean fires per session",
+      "source": "Methods"
+    },
+    {
+      "name": "FiresMin",
+      "macro": "valFiresMin",
+      "raw": 15,
+      "formatted": "15",
+      "fmt": "{:.0f}",
+      "desc": "min fires",
+      "source": "Methods"
+    },
+    {
+      "name": "FiresMax",
+      "macro": "valFiresMax",
+      "raw": 37,
+      "formatted": "37",
+      "fmt": "{:.0f}",
+      "desc": "max fires",
+      "source": "Methods"
+    },
+    {
+      "name": "DirectEdgeFires",
+      "macro": "valDirectEdgeFires",
+      "raw": 948,
+      "formatted": "948",
+      "fmt": "{:.0f}",
+      "desc": "direct-edge fires",
+      "source": "Methods"
+    },
+    {
+      "name": "DirectEdgeSubjects",
+      "macro": "valDirectEdgeSubjects",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "direct-edge subjects",
+      "source": "Methods"
+    },
+    {
+      "name": "NobjFires",
+      "macro": "valNobjFires",
+      "raw": 607,
+      "formatted": "607",
+      "fmt": "{:.0f}",
+      "desc": "n_obj fires",
+      "source": "Methods"
+    },
+    {
+      "name": "WingTrialOneChi",
+      "macro": "valWingTrialOneChi",
+      "raw": 0.23035787741670088,
+      "formatted": "0.23",
+      "fmt": "{:.2f}",
+      "desc": "chi2, wing at trial 1",
+      "source": "chi-square"
+    },
+    {
+      "name": "WingTrialOneP",
+      "macro": "valWingTrialOneP",
+      "raw": 0.6312585946799802,
+      "formatted": "0.63",
+      "fmt": "{:.2f}",
+      "desc": "p, wing at trial 1",
+      "source": "chi-square"
+    },
+    {
+      "name": "SubjIdStruc",
+      "macro": "valSubjIdStruc",
+      "raw": 18.0,
+      "formatted": "18.0",
+      "fmt": "{:.1f}",
+      "desc": "mean subject ID (Structured)",
+      "source": "collection order"
+    },
+    {
+      "name": "SubjIdUnstruc",
+      "macro": "valSubjIdUnstruc",
+      "raw": 19.647058823529413,
+      "formatted": "19.6",
+      "fmt": "{:.1f}",
+      "desc": "mean subject ID (Unstructured)",
+      "source": "collection order"
+    },
+    {
+      "name": "CollectOrderT",
+      "macro": "valCollectOrderT",
+      "raw": -0.4570350037703934,
+      "formatted": "-0.46",
+      "fmt": "{:.2f}",
+      "desc": "t, collection order",
+      "source": "Welch t"
+    },
+    {
+      "name": "CollectOrderP",
+      "macro": "valCollectOrderP",
+      "raw": 0.6506494043203263,
+      "formatted": "0.65",
+      "fmt": "{:.2f}",
+      "desc": "p, collection order",
+      "source": "Welch t"
+    },
+    {
+      "name": "CrossEntryStrucRThree",
+      "macro": "valCrossEntryStrucRThree",
+      "raw": 3.249023,
+      "formatted": "3.25",
+      "fmt": "{:.2f}",
+      "desc": "Structured R3 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryStrucRFour",
+      "macro": "valCrossEntryStrucRFour",
+      "raw": 2.611389,
+      "formatted": "2.61",
+      "fmt": "{:.2f}",
+      "desc": "Structured R4 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryStrucRFive",
+      "macro": "valCrossEntryStrucRFive",
+      "raw": 4.729675,
+      "formatted": "4.73",
+      "fmt": "{:.2f}",
+      "desc": "Structured R5 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryStrucRSix",
+      "macro": "valCrossEntryStrucRSix",
+      "raw": 4.929947,
+      "formatted": "4.93",
+      "fmt": "{:.2f}",
+      "desc": "Structured R6 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryUnstrucRThree",
+      "macro": "valCrossEntryUnstrucRThree",
+      "raw": 3.2009885000000002,
+      "formatted": "3.20",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R3 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryUnstrucRFour",
+      "macro": "valCrossEntryUnstrucRFour",
+      "raw": 3.1099854999999996,
+      "formatted": "3.11",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R4 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryUnstrucRFive",
+      "macro": "valCrossEntryUnstrucRFive",
+      "raw": 2.421234,
+      "formatted": "2.42",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R5 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryUnstrucRSix",
+      "macro": "valCrossEntryUnstrucRSix",
+      "raw": 1.888733,
+      "formatted": "1.89",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R6 cross-entry median (s)",
+      "source": "medians"
+    },
+    {
+      "name": "WingBShareStruc",
+      "macro": "valWingBShareStruc",
+      "raw": 41.21338912133891,
+      "formatted": "41",
+      "fmt": "{:.0f}",
+      "desc": "Structured % fires in Wing B",
+      "source": "proportions"
+    },
+    {
+      "name": "WingBShareUnstruc",
+      "macro": "valWingBShareUnstruc",
+      "raw": 69.7872340425532,
+      "formatted": "70",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured % fires in Wing B",
+      "source": "proportions"
+    },
+    {
+      "name": "WithinRoomRFiveRs",
+      "macro": "valWithinRoomRFiveRs",
+      "raw": -0.35751449920842165,
+      "formatted": "-0.36",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R5 within-room learning r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRFiveP",
+      "macro": "valWithinRoomRFiveP",
+      "raw": 0.0004345740766363093,
+      "formatted": "0.000",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R5 within-room p",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRFiveN",
+      "macro": "valWithinRoomRFiveN",
+      "raw": 93,
+      "formatted": "93",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured R5 n",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRFiveLmmBeta",
+      "macro": "valWithinRoomRFiveLmmBeta",
+      "raw": -0.07881896250746526,
+      "formatted": "-0.079",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R5 within-room slope (LMM, subject intercept)",
+      "source": "LMM"
+    },
+    {
+      "name": "WithinRoomRFiveLmmP",
+      "macro": "valWithinRoomRFiveLmmP",
+      "raw": 0.00022067041203823853,
+      "formatted": "0.000",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R5 within-room slope p (LMM)",
+      "source": "LMM"
+    },
+    {
+      "name": "WithinRoomRSevenRs",
+      "macro": "valWithinRoomRSevenRs",
+      "raw": -0.22861685705879128,
+      "formatted": "-0.23",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R7 within-room learning r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRSevenP",
+      "macro": "valWithinRoomRSevenP",
+      "raw": 0.034242221726253554,
+      "formatted": "0.03",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R7 within-room p",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRSevenN",
+      "macro": "valWithinRoomRSevenN",
+      "raw": 86,
+      "formatted": "86",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured R7 n",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomRSevenLmmBeta",
+      "macro": "valWithinRoomRSevenLmmBeta",
+      "raw": -0.02455520557635352,
+      "formatted": "-0.025",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R7 within-room slope (LMM, subject intercept)",
+      "source": "LMM"
+    },
+    {
+      "name": "WithinRoomRSevenLmmP",
+      "macro": "valWithinRoomRSevenLmmP",
+      "raw": 0.10407811361499927,
+      "formatted": "0.104",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R7 within-room slope p (LMM)",
+      "source": "LMM"
+    },
+    {
+      "name": "WithinRoomREightRs",
+      "macro": "valWithinRoomREightRs",
+      "raw": -0.22655343200762415,
+      "formatted": "-0.23",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R8 within-room learning r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomREightP",
+      "macro": "valWithinRoomREightP",
+      "raw": 0.022714591133838852,
+      "formatted": "0.02",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R8 within-room p",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomREightN",
+      "macro": "valWithinRoomREightN",
+      "raw": 101,
+      "formatted": "101",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured R8 n",
+      "source": "Spearman"
+    },
+    {
+      "name": "WithinRoomREightLmmBeta",
+      "macro": "valWithinRoomREightLmmBeta",
+      "raw": -0.03937061951999113,
+      "formatted": "-0.039",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R8 within-room slope (LMM, subject intercept)",
+      "source": "LMM"
+    },
+    {
+      "name": "WithinRoomREightLmmP",
+      "macro": "valWithinRoomREightLmmP",
+      "raw": 0.0035525453415170163,
+      "formatted": "0.004",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R8 within-room slope p (LMM)",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeDecayStrucBeta",
+      "macro": "valBridgeDecayStrucBeta",
+      "raw": -0.03589671668323319,
+      "formatted": "-0.036",
+      "fmt": "{:.3f}",
+      "desc": "Structured bridge decay beta",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeDecayStrucP",
+      "macro": "valBridgeDecayStrucP",
+      "raw": 0.03439815895410981,
+      "formatted": "0.034",
+      "fmt": "{:.3f}",
+      "desc": "Structured bridge decay p",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeDecayUnstrucBeta",
+      "macro": "valBridgeDecayUnstrucBeta",
+      "raw": -0.03856102104205743,
+      "formatted": "-0.039",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured bridge decay beta",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeDecayUnstrucP",
+      "macro": "valBridgeDecayUnstrucP",
+      "raw": 0.060019322250699086,
+      "formatted": "0.060",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured bridge decay p",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeKBeta",
+      "macro": "valBridgeKBeta",
+      "raw": 0.004579297727031357,
+      "formatted": "0.005",
+      "fmt": "{:.3f}",
+      "desc": "bridge_k x cond beta",
+      "source": "LMM"
+    },
+    {
+      "name": "BridgeKP",
+      "macro": "valBridgeKP",
+      "raw": 0.8661750113400049,
+      "formatted": "0.87",
+      "fmt": "{:.2f}",
+      "desc": "bridge_k x cond p",
+      "source": "LMM"
+    },
+    {
+      "name": "SameWingOverall",
+      "macro": "valSameWingOverall",
+      "raw": 0.6552828175026681,
+      "formatted": "0.66",
+      "fmt": "{:.2f}",
+      "desc": "overall empirical P(same wing)",
+      "source": "empirical"
+    },
+    {
+      "name": "WingSEmain",
+      "macro": "valWingSEmain",
+      "raw": 0.005266844233647103,
+      "formatted": "0.005",
+      "fmt": "{:.3f}",
+      "desc": "wing SE (LMM-RI)",
+      "source": "Table S1"
+    },
+    {
+      "name": "WingSErs",
+      "macro": "valWingSErs",
+      "raw": 0.00832663179987514,
+      "formatted": "0.008",
+      "fmt": "{:.3f}",
+      "desc": "wing SE (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "WingSEgee",
+      "macro": "valWingSEgee",
+      "raw": 0.007241947492141653,
+      "formatted": "0.007",
+      "fmt": "{:.3f}",
+      "desc": "wing SE (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "WingSEols",
+      "macro": "valWingSEols",
+      "raw": 0.007507533984736373,
+      "formatted": "0.008",
+      "fmt": "{:.3f}",
+      "desc": "wing SE (OLS-CR)",
+      "source": "Table S1"
+    },
+    {
+      "name": "WingPRS",
+      "macro": "valWingPRS",
+      "raw": 0.0008795395077035831,
+      "formatted": "0.0009",
+      "fmt": "p-value",
+      "desc": "wing p (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "WingPGEE",
+      "macro": "valWingPGEE",
+      "raw": 0.0009403954521719702,
+      "formatted": "0.0009",
+      "fmt": "p-value",
+      "desc": "wing p (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchSEmain",
+      "macro": "valSwitchSEmain",
+      "raw": 0.07041980234789631,
+      "formatted": "0.070",
+      "fmt": "{:.3f}",
+      "desc": "switch SE (LMM-RI)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchSErs",
+      "macro": "valSwitchSErs",
+      "raw": 0.09202815699886813,
+      "formatted": "0.092",
+      "fmt": "{:.3f}",
+      "desc": "switch SE (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchSEgee",
+      "macro": "valSwitchSEgee",
+      "raw": 0.08358361826708414,
+      "formatted": "0.084",
+      "fmt": "{:.3f}",
+      "desc": "switch SE (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchPRS",
+      "macro": "valSwitchPRS",
+      "raw": 0.017434050084773205,
+      "formatted": "0.017",
+      "fmt": "{:.3f}",
+      "desc": "switch p (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchPGEE",
+      "macro": "valSwitchPGEE",
+      "raw": 0.017491483928298322,
+      "formatted": "0.017",
+      "fmt": "{:.3f}",
+      "desc": "switch p (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdySEmain",
+      "macro": "valBdySEmain",
+      "raw": 0.09869198288717364,
+      "formatted": "0.099",
+      "fmt": "{:.3f}",
+      "desc": "boundary SE (LMM-RI)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyBetaRS",
+      "macro": "valBdyBetaRS",
+      "raw": 0.24815648756122544,
+      "formatted": "0.248",
+      "fmt": "{:.3f}",
+      "desc": "boundary beta (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdySErs",
+      "macro": "valBdySErs",
+      "raw": 0.11723856477866333,
+      "formatted": "0.117",
+      "fmt": "{:.3f}",
+      "desc": "boundary SE (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyPRS",
+      "macro": "valBdyPRS",
+      "raw": 0.03428704269497195,
+      "formatted": "0.034",
+      "fmt": "{:.3f}",
+      "desc": "boundary p (LMM-RS)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyBetaGEE",
+      "macro": "valBdyBetaGEE",
+      "raw": 0.27139316454536794,
+      "formatted": "0.271",
+      "fmt": "{:.3f}",
+      "desc": "boundary beta (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdySEgee",
+      "macro": "valBdySEgee",
+      "raw": 0.11658761739496631,
+      "formatted": "0.117",
+      "fmt": "{:.3f}",
+      "desc": "boundary SE (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyPGEE",
+      "macro": "valBdyPGEE",
+      "raw": 0.019922494259842945,
+      "formatted": "0.020",
+      "fmt": "{:.3f}",
+      "desc": "boundary p (GEE)",
+      "source": "Table S1"
+    },
+    {
+      "name": "TopoCubicOneDiff",
+      "macro": "valTopoCubicOneDiff",
+      "raw": 0.2521440494098861,
+      "formatted": "0.25",
+      "fmt": "{:.2f}",
+      "desc": "best-bipartition within-vs-cross surprisal differential, cubic class 1 (D_KL 0.618)",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoCubicTwoDiff",
+      "macro": "valTopoCubicTwoDiff",
+      "raw": 0.09762560002647547,
+      "formatted": "0.10",
+      "fmt": "{:.2f}",
+      "desc": "best-bipartition within-vs-cross surprisal differential, cubic class 2 (D_KL 0.707)",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoCubicThreeDiff",
+      "macro": "valTopoCubicThreeDiff",
+      "raw": 0.07181149895591266,
+      "formatted": "0.07",
+      "fmt": "{:.2f}",
+      "desc": "best-bipartition within-vs-cross surprisal differential, cubic class 3 (D_KL 0.734)",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoCubicFourDiff",
+      "macro": "valTopoCubicFourDiff",
+      "raw": 0.0,
+      "formatted": "0.00",
+      "fmt": "{:.2f}",
+      "desc": "best-bipartition within-vs-cross surprisal differential, cubic class 4 (D_KL 0.754)",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoCubicFiveDiff",
+      "macro": "valTopoCubicFiveDiff",
+      "raw": 0.022357708175035462,
+      "formatted": "0.02",
+      "fmt": "{:.2f}",
+      "desc": "best-bipartition within-vs-cross surprisal differential, cubic class 5 (D_KL 0.762)",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoBestAltDiff",
+      "macro": "valTopoBestAltDiff",
+      "raw": 0.09762560002647547,
+      "formatted": "0.10",
+      "fmt": "{:.2f}",
+      "desc": "largest best-bipartition differential among the four non-VR cubic classes",
+      "source": "SR on cubic classes"
+    },
+    {
+      "name": "TopoKEightDkl",
+      "macro": "valTopoKEightDkl",
+      "raw": 0.10821358464023279,
+      "formatted": "0.11",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the complete graph K8",
+      "source": "SR on alternative topology"
+    },
+    {
+      "name": "TopoCycleDkl",
+      "macro": "valTopoCycleDkl",
+      "raw": 0.8560506514967989,
+      "formatted": "0.86",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the 8-cycle",
+      "source": "SR on alternative topology"
+    },
+    {
+      "name": "ExpTinfStruc",
+      "macro": "valExpTinfStruc",
+      "raw": 3.1119267664460217,
+      "formatted": "3.11",
+      "fmt": "{:.2f}",
+      "desc": "Structured group exponential asymptote T_inf (s)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTauStruc",
+      "macro": "valExpTauStruc",
+      "raw": 3.106340808959011,
+      "formatted": "3.1",
+      "fmt": "{:.1f}",
+      "desc": "Structured group exponential time constant (trials)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpRsqStruc",
+      "macro": "valExpRsqStruc",
+      "raw": 0.9066304639004251,
+      "formatted": "0.91",
+      "fmt": "{:.2f}",
+      "desc": "Structured group exponential R^2",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTinfUnstruc",
+      "macro": "valExpTinfUnstruc",
+      "raw": 3.6834466710889617,
+      "formatted": "3.68",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured group exponential asymptote T_inf (s)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTauUnstruc",
+      "macro": "valExpTauUnstruc",
+      "raw": 0.8383330465315986,
+      "formatted": "0.8",
+      "fmt": "{:.1f}",
+      "desc": "Unstructured group exponential time constant (trials)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpRsqUnstruc",
+      "macro": "valExpRsqUnstruc",
+      "raw": 0.7280208285700793,
+      "formatted": "0.73",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured group exponential R^2",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTinfMedStruc",
+      "macro": "valExpTinfMedStruc",
+      "raw": 3.0434201415862923,
+      "formatted": "3.04",
+      "fmt": "{:.2f}",
+      "desc": "per-subject median T_inf, Structured (s)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTinfMedUnstruc",
+      "macro": "valExpTinfMedUnstruc",
+      "raw": 3.2198568054282943,
+      "formatted": "3.22",
+      "fmt": "{:.2f}",
+      "desc": "per-subject median T_inf, Unstructured (s)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTinfMWP",
+      "macro": "valExpTinfMWP",
+      "raw": 0.15606926343164354,
+      "formatted": "0.16",
+      "fmt": "{:.2f}",
+      "desc": "T_inf two-sided Mann-Whitney p",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "ExpTauMedStruc",
+      "macro": "valExpTauMedStruc",
+      "raw": 2.3845252605939593,
+      "formatted": "2.4",
+      "fmt": "{:.1f}",
+      "desc": "per-subject median tau, Structured (trials)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTauMedUnstruc",
+      "macro": "valExpTauMedUnstruc",
+      "raw": 1.2560700811321626,
+      "formatted": "1.3",
+      "fmt": "{:.1f}",
+      "desc": "per-subject median tau, Unstructured (trials)",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpTauMWP",
+      "macro": "valExpTauMWP",
+      "raw": 0.39468347837453366,
+      "formatted": "0.39",
+      "fmt": "{:.2f}",
+      "desc": "tau two-sided Mann-Whitney p",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "ExpNFittableStruc",
+      "macro": "valExpNFittableStruc",
+      "raw": 15,
+      "formatted": "15",
+      "fmt": "{:.0f}",
+      "desc": "Structured subjects with usable exponential fits",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpNFittableUnstruc",
+      "macro": "valExpNFittableUnstruc",
+      "raw": 14,
+      "formatted": "14",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured subjects with usable exponential fits",
+      "source": "curve_fit"
+    },
+    {
+      "name": "ExpNFittable",
+      "macro": "valExpNFittable",
+      "raw": 29,
+      "formatted": "29",
+      "fmt": "{:.0f}",
+      "desc": "subjects with usable exponential fits",
+      "source": "curve_fit"
+    },
+    {
+      "name": "QuartDeltaQOne",
+      "macro": "valQuartDeltaQOne",
+      "raw": -0.1687832506613759,
+      "formatted": "-0.17",
+      "fmt": "{:+.2f}",
+      "desc": "Structured-minus-Unstructured switch cost, Q1 (s)",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartDeltaQTwo",
+      "macro": "valQuartDeltaQTwo",
+      "raw": 0.6674687875,
+      "formatted": "+0.67",
+      "fmt": "{:+.2f}",
+      "desc": "Structured-minus-Unstructured switch cost, Q2 (s)",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartDeltaQThree",
+      "macro": "valQuartDeltaQThree",
+      "raw": 0.9183852488095238,
+      "formatted": "+0.92",
+      "fmt": "{:+.2f}",
+      "desc": "Structured-minus-Unstructured switch cost, Q3 (s)",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartDeltaQFour",
+      "macro": "valQuartDeltaQFour",
+      "raw": 0.3975750011904762,
+      "formatted": "+0.40",
+      "fmt": "{:+.2f}",
+      "desc": "Structured-minus-Unstructured switch cost, Q4 (s)",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartNSubs",
+      "macro": "valQuartNSubs",
+      "raw": 33,
+      "formatted": "33",
+      "fmt": "{:.0f}",
+      "desc": "subjects contributing to at least one quartile",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartNSubsAll",
+      "macro": "valQuartNSubsAll",
+      "raw": 19,
+      "formatted": "19",
+      "fmt": "{:.0f}",
+      "desc": "subjects with switch+stay in all four quartiles",
+      "source": "quartile means"
+    },
+    {
+      "name": "QuartPQOne",
+      "macro": "valQuartPQOne",
+      "raw": 0.9160668535206895,
+      "formatted": "0.92",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, Structured vs Unstructured switch cost, Q1",
+      "source": "Welch t"
+    },
+    {
+      "name": "QuartPQTwo",
+      "macro": "valQuartPQTwo",
+      "raw": 0.3076916792473007,
+      "formatted": "0.31",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, Structured vs Unstructured switch cost, Q2",
+      "source": "Welch t"
+    },
+    {
+      "name": "QuartPQThree",
+      "macro": "valQuartPQThree",
+      "raw": 0.06801481690924942,
+      "formatted": "0.07",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, Structured vs Unstructured switch cost, Q3",
+      "source": "Welch t"
+    },
+    {
+      "name": "QuartPQFour",
+      "macro": "valQuartPQFour",
+      "raw": 0.47441487684730665,
+      "formatted": "0.47",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, Structured vs Unstructured switch cost, Q4",
+      "source": "Welch t"
+    },
+    {
+      "name": "MotorNobjBase",
+      "macro": "valMotorNobjBase",
+      "raw": -0.0236506350472325,
+      "formatted": "-0.024",
+      "fmt": "{:.3f}",
+      "desc": "Nobj base wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorNobjAdj",
+      "macro": "valMotorNobjAdj",
+      "raw": -0.02229854674444478,
+      "formatted": "-0.022",
+      "fmt": "{:.3f}",
+      "desc": "Nobj covariate-adjusted wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorNobjNSubj",
+      "macro": "valMotorNobjNSubj",
+      "raw": 23,
+      "formatted": "23",
+      "fmt": "{:.0f}",
+      "desc": "Nobj subjects",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorNobjNFires",
+      "macro": "valMotorNobjNFires",
+      "raw": 614,
+      "formatted": "614",
+      "fmt": "{:.0f}",
+      "desc": "Nobj fires",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamBase",
+      "macro": "valMotorCamBase",
+      "raw": -0.023956242588115354,
+      "formatted": "-0.024",
+      "fmt": "{:.3f}",
+      "desc": "Cam base wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamAdj",
+      "macro": "valMotorCamAdj",
+      "raw": -0.02509826299091871,
+      "formatted": "-0.025",
+      "fmt": "{:.3f}",
+      "desc": "Cam covariate-adjusted wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamNSubj",
+      "macro": "valMotorCamNSubj",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "Cam subjects",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamNFires",
+      "macro": "valMotorCamNFires",
+      "raw": 972,
+      "formatted": "972",
+      "fmt": "{:.0f}",
+      "desc": "Cam fires",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclBase",
+      "macro": "valMotorCamExclBase",
+      "raw": -0.023792612470683774,
+      "formatted": "-0.024",
+      "fmt": "{:.3f}",
+      "desc": "CamExcl base wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclAdj",
+      "macro": "valMotorCamExclAdj",
+      "raw": -0.0247403610121664,
+      "formatted": "-0.025",
+      "fmt": "{:.3f}",
+      "desc": "CamExcl covariate-adjusted wing x cond beta",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclNSubj",
+      "macro": "valMotorCamExclNSubj",
+      "raw": 34,
+      "formatted": "34",
+      "fmt": "{:.0f}",
+      "desc": "CamExcl subjects",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclNFires",
+      "macro": "valMotorCamExclNFires",
+      "raw": 938,
+      "formatted": "938",
+      "fmt": "{:.0f}",
+      "desc": "CamExcl fires",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclPct",
+      "macro": "valMotorCamExclPct",
+      "raw": -3.9833731695096493,
+      "formatted": "-4.0",
+      "fmt": "{:.1f}",
+      "desc": "motor % (camera, subject 13 excluded)",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclLo",
+      "macro": "valMotorCamExclLo",
+      "raw": -36.72072207715637,
+      "formatted": "-36.7",
+      "fmt": "{:.1f}",
+      "desc": "motor CI low (camera excl)",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "MotorCamExclHi",
+      "macro": "valMotorCamExclHi",
+      "raw": 2.734738487725062,
+      "formatted": "2.7",
+      "fmt": "{:.1f}",
+      "desc": "motor CI high (camera excl)",
+      "source": "motor decomposition"
+    },
+    {
+      "name": "SimPureSRWingBeta",
+      "macro": "valSimPureSRWingBeta",
+      "raw": 0.00024278531161431565,
+      "formatted": "0.000",
+      "fmt": "{:.3f}",
+      "desc": "PureSR simulated wing x cond beta (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRWingP",
+      "macro": "valSimPureSRWingP",
+      "raw": 0.9134698674055143,
+      "formatted": "0.913",
+      "fmt": "p-value",
+      "desc": "PureSR simulated wing x cond p (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRSwitchBeta",
+      "macro": "valSimPureSRSwitchBeta",
+      "raw": -0.06682500768319072,
+      "formatted": "-0.067",
+      "fmt": "{:.3f}",
+      "desc": "PureSR simulated switch x cond beta (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRSwitchP",
+      "macro": "valSimPureSRSwitchP",
+      "raw": 0.08909050681788483,
+      "formatted": "0.089",
+      "fmt": "p-value",
+      "desc": "PureSR simulated switch x cond p (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRSwitchUnstruc",
+      "macro": "valSimPureSRSwitchUnstruc",
+      "raw": 0.08263673153002832,
+      "formatted": "0.083",
+      "fmt": "{:.3f}",
+      "desc": "PureSR simulated switch main effect, Unstructured (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRSwitchStruc",
+      "macro": "valSimPureSRSwitchStruc",
+      "raw": 0.0158117238468376,
+      "formatted": "0.016",
+      "fmt": "{:.3f}",
+      "desc": "PureSR simulated switch effect, Structured (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimPureSRNAgents",
+      "macro": "valSimPureSRNAgents",
+      "raw": 200,
+      "formatted": "200",
+      "fmt": "{:.0f}",
+      "desc": "PureSR simulated agents",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainWingBeta",
+      "macro": "valSimSRGainWingBeta",
+      "raw": -0.0007643948040045657,
+      "formatted": "-0.001",
+      "fmt": "{:.3f}",
+      "desc": "SRGain simulated wing x cond beta (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainWingP",
+      "macro": "valSimSRGainWingP",
+      "raw": 0.7343296942620355,
+      "formatted": "0.734",
+      "fmt": "p-value",
+      "desc": "SRGain simulated wing x cond p (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainSwitchBeta",
+      "macro": "valSimSRGainSwitchBeta",
+      "raw": 0.11084904635557906,
+      "formatted": "0.111",
+      "fmt": "{:.3f}",
+      "desc": "SRGain simulated switch x cond beta (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainSwitchP",
+      "macro": "valSimSRGainSwitchP",
+      "raw": 0.002857586825570053,
+      "formatted": "0.003",
+      "fmt": "p-value",
+      "desc": "SRGain simulated switch x cond p (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainSwitchUnstruc",
+      "macro": "valSimSRGainSwitchUnstruc",
+      "raw": 0.03992099712645546,
+      "formatted": "0.040",
+      "fmt": "{:.3f}",
+      "desc": "SRGain simulated switch main effect, Unstructured (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainSwitchStruc",
+      "macro": "valSimSRGainSwitchStruc",
+      "raw": 0.15077004348203452,
+      "formatted": "0.151",
+      "fmt": "{:.3f}",
+      "desc": "SRGain simulated switch effect, Structured (OLS-CR)",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimSRGainNAgents",
+      "macro": "valSimSRGainNAgents",
+      "raw": 200,
+      "formatted": "200",
+      "fmt": "{:.0f}",
+      "desc": "SRGain simulated agents",
+      "source": "SR-agent simulation"
+    },
+    {
+      "name": "SimRealWingBeta",
+      "macro": "valSimRealWingBeta",
+      "raw": -0.027349632145218527,
+      "formatted": "-0.027",
+      "fmt": "{:.3f}",
+      "desc": "empirical wing x cond beta under the simulation spec (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "SimRealWingP",
+      "macro": "valSimRealWingP",
+      "raw": 0.00023160474320378335,
+      "formatted": "0.0002",
+      "fmt": "p-value",
+      "desc": "empirical wing x cond p under the simulation spec (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "SimRealSwitchBeta",
+      "macro": "valSimRealSwitchBeta",
+      "raw": 0.29569563225232665,
+      "formatted": "0.296",
+      "fmt": "{:.3f}",
+      "desc": "empirical switch x cond beta under the simulation spec (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "SimRealSwitchP",
+      "macro": "valSimRealSwitchP",
+      "raw": 0.0029060200631464694,
+      "formatted": "0.003",
+      "fmt": "p-value",
+      "desc": "empirical switch x cond p under the simulation spec (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "SimRealSwitchUnstruc",
+      "macro": "valSimRealSwitchUnstruc",
+      "raw": -0.16408665186888152,
+      "formatted": "-0.164",
+      "fmt": "{:.3f}",
+      "desc": "empirical switch main effect, Unstructured (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "SimRealSwitchStruc",
+      "macro": "valSimRealSwitchStruc",
+      "raw": 0.13160898038344512,
+      "formatted": "0.132",
+      "fmt": "{:.3f}",
+      "desc": "empirical switch effect, Structured (OLS-CR)",
+      "source": "OLS cluster-robust"
+    },
+    {
+      "name": "EtaNFires",
+      "macro": "valEtaNFires",
+      "raw": 948,
+      "formatted": "948",
+      "fmt": "{:.0f}",
+      "desc": "direct-edge fires entering the eta analyses",
+      "source": "Methods"
+    },
+    {
+      "name": "EtaNSubj",
+      "macro": "valEtaNSubj",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "subjects entering the eta analyses",
+      "source": "Methods"
+    },
+    {
+      "name": "EtaGridLo",
+      "macro": "valEtaGridLo",
+      "raw": 0.5,
+      "formatted": "0.50",
+      "fmt": "{:.2f}",
+      "desc": "lower edge of the eta search grid",
+      "source": "design"
+    },
+    {
+      "name": "EtaGridHi",
+      "macro": "valEtaGridHi",
+      "raw": 0.98,
+      "formatted": "0.98",
+      "fmt": "{:.2f}",
+      "desc": "upper edge of the eta search grid",
+      "source": "design"
+    },
+    {
+      "name": "EtaBest",
+      "macro": "valEtaBest",
+      "raw": 0.5,
+      "formatted": "0.50",
+      "fmt": "{:.2f}",
+      "desc": "eta minimising AIC on the search grid (a grid-edge solution if it equals EtaGridHi)",
+      "source": "AIC profile"
+    },
+    {
+      "name": "EtaDeltaAICatPrior",
+      "macro": "valEtaDeltaAICatPrior",
+      "raw": 0.35560373829957825,
+      "formatted": "0.36",
+      "fmt": "{:.2f}",
+      "desc": "Delta AIC at the prior eta = 0.80",
+      "source": "AIC profile"
+    },
+    {
+      "name": "EtaAICRange",
+      "macro": "valEtaAICRange",
+      "raw": 0.4272818455365268,
+      "formatted": "0.4",
+      "fmt": "{:.1f}",
+      "desc": "total AIC range across the eta grid",
+      "source": "AIC profile"
+    },
+    {
+      "name": "EtaProfileMonotoneSteps",
+      "macro": "valEtaProfileMonotoneSteps",
+      "raw": 7,
+      "formatted": "7",
+      "fmt": "{:.0f}",
+      "desc": "number of decreasing steps in the AIC profile",
+      "source": "AIC profile"
+    },
+    {
+      "name": "EtaGridSteps",
+      "macro": "valEtaGridSteps",
+      "raw": 48,
+      "formatted": "48",
+      "fmt": "{:.0f}",
+      "desc": "number of steps in the eta grid",
+      "source": "design"
+    },
+    {
+      "name": "EtaPredCorrMin",
+      "macro": "valEtaPredCorrMin",
+      "raw": 0.9968528289876235,
+      "formatted": "0.997",
+      "fmt": "{:.3f}",
+      "desc": "minimum correlation between the surprisal predictor at any grid eta and at eta = 0.80",
+      "source": "AIC profile"
+    },
+    {
+      "name": "SurpEtaBetaAtPrior",
+      "macro": "valSurpEtaBetaAtPrior",
+      "raw": 0.13711388055760462,
+      "formatted": "0.137",
+      "fmt": "{:.3f}",
+      "desc": "surprisal x condition beta at eta = 0.80 (direct-edge frame)",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaPAtPrior",
+      "macro": "valSurpEtaPAtPrior",
+      "raw": 4.214614328807368e-05,
+      "formatted": "4.2 \\times 10^{-5}",
+      "fmt": "p-value",
+      "desc": "surprisal x condition p at eta = 0.80 (direct-edge frame)",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaBetaLo",
+      "macro": "valSurpEtaBetaLo",
+      "raw": 0.1358448652447192,
+      "formatted": "0.136",
+      "fmt": "{:.3f}",
+      "desc": "smallest surprisal x condition beta across the eta grid",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaBetaHi",
+      "macro": "valSurpEtaBetaHi",
+      "raw": 0.1371898813149372,
+      "formatted": "0.137",
+      "fmt": "{:.3f}",
+      "desc": "largest surprisal x condition beta across the eta grid",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaPMax",
+      "macro": "valSurpEtaPMax",
+      "raw": 4.870060375068449e-05,
+      "formatted": "4.9 \\times 10^{-5}",
+      "fmt": "p-value",
+      "desc": "largest surprisal x condition p across the eta grid",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaNSig",
+      "macro": "valSurpEtaNSig",
+      "raw": 49,
+      "formatted": "49",
+      "fmt": "{:.0f}",
+      "desc": "grid points with surprisal x condition p < 0.05",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "SurpEtaNGrid",
+      "macro": "valSurpEtaNGrid",
+      "raw": 49,
+      "formatted": "49",
+      "fmt": "{:.0f}",
+      "desc": "grid points in the eta sweep",
+      "source": "LMM (eta sweep)"
+    },
+    {
+      "name": "ExemplarDklC",
+      "macro": "valExemplarDklC",
+      "raw": 0.44085978013209015,
+      "formatted": "0.44",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the Fig. S1c exemplar plan",
+      "source": "RPLAN"
+    },
+    {
+      "name": "ExemplarDklD",
+      "macro": "valExemplarDklD",
+      "raw": 0.475675955807756,
+      "formatted": "0.48",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the Fig. S1d exemplar plan",
+      "source": "RPLAN"
+    },
+    {
+      "name": "ExemplarDklE",
+      "macro": "valExemplarDklE",
+      "raw": 0.49570296144495846,
+      "formatted": "0.50",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the Fig. S1e exemplar plan",
+      "source": "RPLAN"
+    },
+    {
+      "name": "ExemplarDklF",
+      "macro": "valExemplarDklF",
+      "raw": 0.5249733793103708,
+      "formatted": "0.52",
+      "fmt": "{:.2f}",
+      "desc": "D_KL of the Fig. S1f exemplar plan",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RoomSlopeMax",
+      "macro": "valRoomSlopeMax",
+      "raw": -0.01180686641136743,
+      "formatted": "-0.012",
+      "fmt": "{:.3f}",
+      "desc": "least negative per-room learning slope (Structured)",
+      "source": "per-room OLS"
+    },
+    {
+      "name": "RoomSlopeMin",
+      "macro": "valRoomSlopeMin",
+      "raw": -0.05167167589961561,
+      "formatted": "-0.052",
+      "fmt": "{:.3f}",
+      "desc": "most negative per-room learning slope (Structured)",
+      "source": "per-room OLS"
+    },
+    {
+      "name": "RoomSlopeN",
+      "macro": "valRoomSlopeN",
+      "raw": 8,
+      "formatted": "8",
+      "fmt": "{:.0f}",
+      "desc": "rooms with a fitted slope (Structured)",
+      "source": "per-room OLS"
+    },
+    {
+      "name": "SwitchBetaOLS",
+      "macro": "valSwitchBetaOLS",
+      "raw": 0.31970408483206264,
+      "formatted": "0.320",
+      "fmt": "{:.3f}",
+      "desc": "switch beta (OLS cluster-robust)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchSEols",
+      "macro": "valSwitchSEols",
+      "raw": 0.09489557336675901,
+      "formatted": "0.095",
+      "fmt": "{:.3f}",
+      "desc": "switch SE (OLS-CR)",
+      "source": "Table S1"
+    },
+    {
+      "name": "SwitchPOLS",
+      "macro": "valSwitchPOLS",
+      "raw": 0.000754388383359752,
+      "formatted": "0.001",
+      "fmt": "{:.3f}",
+      "desc": "switch p (OLS-CR)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyBetaOLS",
+      "macro": "valBdyBetaOLS",
+      "raw": 0.30382310385417216,
+      "formatted": "0.304",
+      "fmt": "{:.3f}",
+      "desc": "boundary beta (OLS cluster-robust)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdySEols",
+      "macro": "valBdySEols",
+      "raw": 0.12053315104232169,
+      "formatted": "0.121",
+      "fmt": "{:.3f}",
+      "desc": "boundary SE (OLS-CR)",
+      "source": "Table S1"
+    },
+    {
+      "name": "BdyPOLS",
+      "macro": "valBdyPOLS",
+      "raw": 0.011713494054321937,
+      "formatted": "0.012",
+      "fmt": "{:.3f}",
+      "desc": "boundary p (OLS-CR)",
+      "source": "Table S1"
+    },
+    {
+      "name": "RoomSeqNSubj",
+      "macro": "valRoomSeqNSubj",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "subjects with valid room-sequence logs",
+      "source": "room sequences"
+    },
+    {
+      "name": "WingAShareStrucPct",
+      "macro": "valWingAShareStrucPct",
+      "raw": 58.78661087866108,
+      "formatted": "58.8",
+      "fmt": "{:.1f}",
+      "desc": "Structured %% of fires in Wing A",
+      "source": "room sequences"
+    },
+    {
+      "name": "WingBShareUnstrucPct",
+      "macro": "valWingBShareUnstrucPct",
+      "raw": 69.7872340425532,
+      "formatted": "69.8",
+      "fmt": "{:.1f}",
+      "desc": "Unstructured %% of fires in Wing B",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitUnstrucRFive",
+      "macro": "valVisitUnstrucRFive",
+      "raw": 5.470588235294118,
+      "formatted": "5.47",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured mean visits to R5 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitStrucRFive",
+      "macro": "valVisitStrucRFive",
+      "raw": 4.055555555555555,
+      "formatted": "4.06",
+      "fmt": "{:.2f}",
+      "desc": "Structured mean visits to R5 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitUnstrucRSeven",
+      "macro": "valVisitUnstrucRSeven",
+      "raw": 5.0588235294117645,
+      "formatted": "5.06",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured mean visits to R7 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitStrucRSeven",
+      "macro": "valVisitStrucRSeven",
+      "raw": 3.2777777777777777,
+      "formatted": "3.28",
+      "fmt": "{:.2f}",
+      "desc": "Structured mean visits to R7 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitUnstrucREight",
+      "macro": "valVisitUnstrucREight",
+      "raw": 5.9411764705882355,
+      "formatted": "5.94",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured mean visits to R8 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "VisitStrucREight",
+      "macro": "valVisitStrucREight",
+      "raw": 1.5555555555555556,
+      "formatted": "1.56",
+      "fmt": "{:.2f}",
+      "desc": "Structured mean visits to R8 per subject",
+      "source": "room sequences"
+    },
+    {
+      "name": "RoomVisitR",
+      "macro": "valRoomVisitR",
+      "raw": -0.08172488283015597,
+      "formatted": "-0.08",
+      "fmt": "{:.2f}",
+      "desc": "between-condition r of mean visit fraction",
+      "source": "Pearson r"
+    },
+    {
+      "name": "RoomVisitP",
+      "macro": "valRoomVisitP",
+      "raw": 0.8474467737545741,
+      "formatted": "0.85",
+      "fmt": "{:.2f}",
+      "desc": "between-condition p of mean visit fraction",
+      "source": "Pearson r"
+    },
+    {
+      "name": "RoomTimeR",
+      "macro": "valRoomTimeR",
+      "raw": 0.21550212129996665,
+      "formatted": "0.22",
+      "fmt": "{:.2f}",
+      "desc": "between-condition r of mean time per room",
+      "source": "Pearson r"
+    },
+    {
+      "name": "RoomTimeP",
+      "macro": "valRoomTimeP",
+      "raw": 0.6082694376962603,
+      "formatted": "0.61",
+      "fmt": "{:.2f}",
+      "desc": "between-condition p of mean time per room",
+      "source": "Pearson r"
+    },
+    {
+      "name": "WingBalNSubj",
+      "macro": "valWingBalNSubj",
+      "raw": 25,
+      "formatted": "25",
+      "fmt": "{:.0f}",
+      "desc": "wing-balanced subjects (0.20-0.80 Wing A)",
+      "source": "wing exposure"
+    },
+    {
+      "name": "WingExpBeta",
+      "macro": "valWingExpBeta",
+      "raw": -0.03406496482168568,
+      "formatted": "-0.034",
+      "fmt": "{:.3f}",
+      "desc": "wing x cond beta, wing-balanced subjects",
+      "source": "wing exposure"
+    },
+    {
+      "name": "WingExpP",
+      "macro": "valWingExpP",
+      "raw": 3.1186560698858846e-05,
+      "formatted": "3.1 \\times 10^{-5}",
+      "fmt": "p-value",
+      "desc": "wing x cond p, wing-balanced subjects",
+      "source": "wing exposure"
+    },
+    {
+      "name": "SwitchExpBeta",
+      "macro": "valSwitchExpBeta",
+      "raw": 0.2020055595881352,
+      "formatted": "0.202",
+      "fmt": "{:.3f}",
+      "desc": "switch x cond beta, wing-balanced subjects",
+      "source": "wing exposure"
+    },
+    {
+      "name": "SwitchExpP",
+      "macro": "valSwitchExpP",
+      "raw": 0.014803468054754356,
+      "formatted": "0.015",
+      "fmt": "{:.3f}",
+      "desc": "switch x cond p, wing-balanced subjects",
+      "source": "wing exposure"
+    },
+    {
+      "name": "CovarBetaMax",
+      "macro": "valCovarBetaMax",
+      "raw": -0.022035242874388284,
+      "formatted": "-0.022",
+      "fmt": "{:.3f}",
+      "desc": "least negative wing x cond beta across covariate models",
+      "source": "covariate LMMs"
+    },
+    {
+      "name": "CovarBetaMin",
+      "macro": "valCovarBetaMin",
+      "raw": -0.02554154527341174,
+      "formatted": "-0.026",
+      "fmt": "{:.3f}",
+      "desc": "most negative wing x cond beta across covariate models",
+      "source": "covariate LMMs"
+    },
+    {
+      "name": "CrossEntryDiffRFive",
+      "macro": "valCrossEntryDiffRFive",
+      "raw": 2.308441,
+      "formatted": "2.31",
+      "fmt": "{:.2f}",
+      "desc": "Structured-minus-Unstructured cross-entry median, R5 (s)",
+      "source": "medians"
+    },
+    {
+      "name": "CrossEntryDiffRSix",
+      "macro": "valCrossEntryDiffRSix",
+      "raw": 3.041214,
+      "formatted": "3.04",
+      "fmt": "{:.2f}",
+      "desc": "Structured-minus-Unstructured cross-entry median, R6 (s)",
+      "source": "medians"
+    },
+    {
+      "name": "PerRoomLearnStrucRs",
+      "macro": "valPerRoomLearnStrucRs",
+      "raw": -0.34831450810357,
+      "formatted": "-0.35",
+      "fmt": "{:.2f}",
+      "desc": "Structured per-room learning Spearman r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "PerRoomLearnStrucP",
+      "macro": "valPerRoomLearnStrucP",
+      "raw": 4.4253944989723106e-15,
+      "formatted": "4.4 \\times 10^{-15}",
+      "fmt": "p-value",
+      "desc": "Structured per-room learning p",
+      "source": "Spearman"
+    },
+    {
+      "name": "PerRoomLearnUnstrucRs",
+      "macro": "valPerRoomLearnUnstrucRs",
+      "raw": -0.14835397136338027,
+      "formatted": "-0.15",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured per-room learning Spearman r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "PerRoomLearnUnstrucP",
+      "macro": "valPerRoomLearnUnstrucP",
+      "raw": 0.0012573558893703006,
+      "formatted": "0.001",
+      "fmt": "p-value",
+      "desc": "Unstructured per-room learning p",
+      "source": "Spearman"
+    },
+    {
+      "name": "RoomSixNFires",
+      "macro": "valRoomSixNFires",
+      "raw": 48,
+      "formatted": "48",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured within-room fires at R6",
+      "source": "Spearman"
+    },
+    {
+      "name": "RoomSixPerSubj",
+      "macro": "valRoomSixPerSubj",
+      "raw": 2.823529411764706,
+      "formatted": "2.8",
+      "fmt": "{:.1f}",
+      "desc": "Unstructured R6 fires per subject",
+      "source": "Spearman"
+    },
+    {
+      "name": "RoomSixRs",
+      "macro": "valRoomSixRs",
+      "raw": -0.2805597229295491,
+      "formatted": "-0.28",
+      "fmt": "{:.2f}",
+      "desc": "Unstructured R6 within-room learning r_s",
+      "source": "Spearman"
+    },
+    {
+      "name": "RoomSixP",
+      "macro": "valRoomSixP",
+      "raw": 0.0534178125767255,
+      "formatted": "0.053",
+      "fmt": "{:.3f}",
+      "desc": "Unstructured R6 within-room learning p",
+      "source": "Spearman"
+    },
+    {
+      "name": "CovarPathP",
+      "macro": "valCovarPathP",
+      "raw": 0.33159160856219067,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, total_path by condition",
+      "source": "Welch t"
+    },
+    {
+      "name": "CovarSpeedP",
+      "macro": "valCovarSpeedP",
+      "raw": 0.33188628932900366,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, mean_speed by condition",
+      "source": "Welch t"
+    },
+    {
+      "name": "CovarStillP",
+      "macro": "valCovarStillP",
+      "raw": 0.39234492718602,
+      "formatted": "0.39",
+      "fmt": "{:.2f}",
+      "desc": "Welch p, frac_still by condition",
+      "source": "Welch t"
+    },
+    {
+      "name": "TeleportMWP",
+      "macro": "valTeleportMWP",
+      "raw": 0.0020924137850119773,
+      "formatted": "0.002",
+      "fmt": "{:.3f}",
+      "desc": "Mann-Whitney p, camera teleport counts by condition",
+      "source": "Mann-Whitney"
+    },
+    {
+      "name": "TeleportMeanStruc",
+      "macro": "valTeleportMeanStruc",
+      "raw": 35.77777777777778,
+      "formatted": "35.8",
+      "fmt": "{:.1f}",
+      "desc": "mean camera teleports, Structured",
+      "source": "descriptive"
+    },
+    {
+      "name": "TeleportMeanUnstruc",
+      "macro": "valTeleportMeanUnstruc",
+      "raw": 14.705882352941176,
+      "formatted": "14.7",
+      "fmt": "{:.1f}",
+      "desc": "mean camera teleports, Unstructured",
+      "source": "descriptive"
+    },
+    {
+      "name": "TortuosityP",
+      "macro": "valTortuosityP",
+      "raw": 0.02979964813374389,
+      "formatted": "0.03",
+      "fmt": "{:.2f}",
+      "desc": "tortuosity Welch p, all subjects",
+      "source": "Welch t"
+    },
+    {
+      "name": "TortuosityNExtreme",
+      "macro": "valTortuosityNExtreme",
+      "raw": 5,
+      "formatted": "5",
+      "fmt": "{:.0f}",
+      "desc": "subjects with tortuosity above 500",
+      "source": "Welch t"
+    },
+    {
+      "name": "TortuosityPExcl",
+      "macro": "valTortuosityPExcl",
+      "raw": 0.8831274239673205,
+      "formatted": "0.88",
+      "fmt": "{:.2f}",
+      "desc": "tortuosity Welch p excluding extreme values",
+      "source": "Welch t"
+    },
+    {
+      "name": "BoxOnePhatA",
+      "macro": "valBoxOnePhatA",
+      "raw": 0.18330308529945552,
+      "formatted": "0.18",
+      "fmt": "{:.2f}",
+      "desc": "SR-blurred P-hat from R4 to neighbour 1 (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatB",
+      "macro": "valBoxOnePhatB",
+      "raw": 0.18330308529945552,
+      "formatted": "0.18",
+      "fmt": "{:.2f}",
+      "desc": "SR-blurred P-hat from R4 to neighbour 2 (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatC",
+      "macro": "valBoxOnePhatC",
+      "raw": 0.1456855304405213,
+      "formatted": "0.15",
+      "fmt": "{:.2f}",
+      "desc": "SR-blurred P-hat from R4 to neighbour 3 (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatRThree",
+      "macro": "valBoxOnePhatRThree",
+      "raw": 0.1174723642963207,
+      "formatted": "0.117",
+      "fmt": "{:.3f}",
+      "desc": "P-hat(R3 | R4), non-neighbour within wing (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatRSeven",
+      "macro": "valBoxOnePhatRSeven",
+      "raw": 0.07985480943738653,
+      "formatted": "0.080",
+      "fmt": "{:.3f}",
+      "desc": "P-hat(R7 | R4), non-neighbour across wings (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatSelf",
+      "macro": "valBoxOnePhatSelf",
+      "raw": 0.13661112027718192,
+      "formatted": "0.137",
+      "fmt": "{:.3f}",
+      "desc": "P-hat(R4 | R4), self-return (Box 1a)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOneNeighbourMass",
+      "macro": "valBoxOneNeighbourMass",
+      "raw": 0.5122917010394323,
+      "formatted": "0.51",
+      "fmt": "{:.2f}",
+      "desc": "share of P-hat(. | R4) on the three neighbours",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatAThree",
+      "macro": "valBoxOnePhatAThree",
+      "raw": 0.18330308529945552,
+      "formatted": "0.183",
+      "fmt": "{:.3f}",
+      "desc": "P-hat from R4 to neighbour 1, 3 dp (Box 1a panel)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatBThree",
+      "macro": "valBoxOnePhatBThree",
+      "raw": 0.18330308529945552,
+      "formatted": "0.183",
+      "fmt": "{:.3f}",
+      "desc": "P-hat from R4 to neighbour 2, 3 dp (Box 1a panel)",
+      "source": "SR"
+    },
+    {
+      "name": "BoxOnePhatCThree",
+      "macro": "valBoxOnePhatCThree",
+      "raw": 0.1456855304405213,
+      "formatted": "0.146",
+      "fmt": "{:.3f}",
+      "desc": "P-hat from R4 to neighbour 3, 3 dp (Box 1a panel)",
+      "source": "SR"
+    },
+    {
+      "name": "RplanNValidFmt",
+      "macro": "valRplanNValidFmt",
+      "raw": 80741,
+      "formatted": "80{,}741",
+      "fmt": "latex-thousands",
+      "desc": "RPLAN corpus size, LaTeX-formatted",
+      "source": "RPLAN"
+    },
+    {
+      "name": "IndCrossDiff",
+      "macro": "valIndCrossDiff",
+      "raw": 2.0,
+      "formatted": "2.0",
+      "fmt": "{:.1f}",
+      "desc": "cross-wing transition difference, fast minus slow learners",
+      "source": "group means"
+    },
+    {
+      "name": "NobjStrucFires",
+      "macro": "valNobjStrucFires",
+      "raw": 285,
+      "formatted": "285",
+      "fmt": "{:.0f}",
+      "desc": "Structured fires with the n_obj annotation",
+      "source": "Methods"
+    },
+    {
+      "name": "JointWingBeta",
+      "macro": "valJointWingBeta",
+      "raw": -0.031276587411330624,
+      "formatted": "-0.031",
+      "fmt": "{:.3f}",
+      "desc": "joint model wing-level learning beta (Structured)",
+      "source": "LMM"
+    },
+    {
+      "name": "JointWingP",
+      "macro": "valJointWingP",
+      "raw": 5.194796303737954e-07,
+      "formatted": "0.0000",
+      "fmt": "{:.4f}",
+      "desc": "joint model wing-level learning p (Structured)",
+      "source": "LMM"
+    },
+    {
+      "name": "JointRoomBeta",
+      "macro": "valJointRoomBeta",
+      "raw": -0.027687001343280445,
+      "formatted": "-0.028",
+      "fmt": "{:.3f}",
+      "desc": "joint model room-level learning beta (Structured)",
+      "source": "LMM"
+    },
+    {
+      "name": "JointRoomP",
+      "macro": "valJointRoomP",
+      "raw": 0.09763915749182663,
+      "formatted": "0.10",
+      "fmt": "{:.2f}",
+      "desc": "joint model room-level learning p (Structured)",
+      "source": "LMM"
+    },
+    {
+      "name": "EtaNFittable",
+      "macro": "valEtaNFittable",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "subjects with at least 15 direct-edge fires",
+      "source": "per-subject eta profile"
+    },
+    {
+      "name": "EtaNFlat",
+      "macro": "valEtaNFlat",
+      "raw": 6,
+      "formatted": "6",
+      "fmt": "{:.0f}",
+      "desc": "subjects whose eta profile is numerically flat (only two distinct surprisal values: no bridge fire)",
+      "source": "per-subject eta profile"
+    },
+    {
+      "name": "EtaNAtEdge",
+      "macro": "valEtaNAtEdge",
+      "raw": 18,
+      "formatted": "18",
+      "fmt": "{:.0f}",
+      "desc": "non-flat subjects whose eta point estimate sits on a grid edge",
+      "source": "per-subject eta profile"
+    },
+    {
+      "name": "EtaNCIFullRange",
+      "macro": "valEtaNCIFullRange",
+      "raw": 35,
+      "formatted": "35",
+      "fmt": "{:.0f}",
+      "desc": "subjects whose 95% profile-likelihood interval spans the whole grid",
+      "source": "per-subject eta profile"
+    },
+    {
+      "name": "EtaMaxNllRange",
+      "macro": "valEtaMaxNllRange",
+      "raw": 0.44556134722578555,
+      "formatted": "0.45",
+      "fmt": "{:.2f}",
+      "desc": "largest per-subject NLL range across the eta grid (nats; 1.92 would be needed to exclude any eta)",
+      "source": "per-subject eta profile"
+    },
+    {
+      "name": "EtaGridWidth",
+      "macro": "valEtaGridWidth",
+      "raw": 0.48,
+      "formatted": "0.48",
+      "fmt": "{:.2f}",
+      "desc": "width of the eta search grid",
+      "source": "design"
+    },
+    {
+      "name": "EmpiricalDiff",
+      "macro": "valEmpiricalDiff",
+      "raw": 0.15703019606466118,
+      "formatted": "0.16",
+      "fmt": "{:.2f}",
+      "desc": "empirical within-vs-cross surprisal differential (nats)",
+      "source": "SR on empirical transitions"
+    },
+    {
+      "name": "NobjSubjects",
+      "macro": "valNobjSubjects",
+      "raw": 23,
+      "formatted": "23",
+      "fmt": "{:.0f}",
+      "desc": "subjects with the n_obj annotation",
+      "source": "Methods"
+    },
+    {
+      "name": "SwitchNFires",
+      "macro": "valSwitchNFires",
+      "raw": 937,
+      "formatted": "937",
+      "fmt": "{:.0f}",
+      "desc": "switch-analysis fire events",
+      "source": "Methods"
+    },
+    {
+      "name": "NullDklOne",
+      "macro": "valNullDklOne",
+      "raw": 0.618,
+      "formatted": "0.618",
+      "fmt": "{:.3f}",
+      "desc": "distinct random-graph D_KL value 1",
+      "source": "random walk"
+    },
+    {
+      "name": "NullDklTwo",
+      "macro": "valNullDklTwo",
+      "raw": 0.707,
+      "formatted": "0.707",
+      "fmt": "{:.3f}",
+      "desc": "distinct random-graph D_KL value 2",
+      "source": "random walk"
+    },
+    {
+      "name": "NullDklThree",
+      "macro": "valNullDklThree",
+      "raw": 0.734,
+      "formatted": "0.734",
+      "fmt": "{:.3f}",
+      "desc": "distinct random-graph D_KL value 3",
+      "source": "random walk"
+    },
+    {
+      "name": "NullDklFour",
+      "macro": "valNullDklFour",
+      "raw": 0.754,
+      "formatted": "0.754",
+      "fmt": "{:.3f}",
+      "desc": "distinct random-graph D_KL value 4",
+      "source": "random walk"
+    },
+    {
+      "name": "NullDklFive",
+      "macro": "valNullDklFive",
+      "raw": 0.762,
+      "formatted": "0.762",
+      "fmt": "{:.3f}",
+      "desc": "distinct random-graph D_KL value 5",
+      "source": "random walk"
+    },
+    {
+      "name": "NullNDistinct",
+      "macro": "valNullNDistinct",
+      "raw": 5,
+      "formatted": "5",
+      "fmt": "{:.0f}",
+      "desc": "distinct D_KL values in the random-graph null",
+      "source": "random walk"
+    },
+    {
+      "name": "RplanAboveCount",
+      "macro": "valRplanAboveCount",
+      "raw": 100,
+      "formatted": "100",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN plans at or above the VR graph",
+      "source": "RPLAN"
+    },
+    {
+      "name": "RplanEightRoomTotal",
+      "macro": "valRplanEightRoomTotal",
+      "raw": 20346,
+      "formatted": "20346",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN 8-room plans",
+      "source": "RPLAN"
+    },
+    {
+      "name": "WingPermTailPct",
+      "macro": "valWingPermTailPct",
+      "raw": 0.20000000000000284,
+      "formatted": "0.2",
+      "fmt": "{:.1f}",
+      "desc": "wing permutation tail percentage",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "SurpWithinLo",
+      "macro": "valSurpWithinLo",
+      "raw": 1.584346990440574,
+      "formatted": "1.58",
+      "fmt": "{:.2f}",
+      "desc": "lowest within-wing edge surprisal (nats)",
+      "source": "SR"
+    },
+    {
+      "name": "SurpWithinHi",
+      "macro": "valSurpWithinHi",
+      "raw": 1.6966142923116552,
+      "formatted": "1.70",
+      "fmt": "{:.2f}",
+      "desc": "highest within-wing edge surprisal (nats)",
+      "source": "SR"
+    },
+    {
+      "name": "TrialOneAStruc",
+      "macro": "valTrialOneAStruc",
+      "raw": 12,
+      "formatted": "12",
+      "fmt": "{:.0f}",
+      "desc": "Structured subjects entering Wing A first",
+      "source": "chi-square"
+    },
+    {
+      "name": "TrialOneBStruc",
+      "macro": "valTrialOneBStruc",
+      "raw": 6,
+      "formatted": "6",
+      "fmt": "{:.0f}",
+      "desc": "Structured subjects entering Wing B first",
+      "source": "chi-square"
+    },
+    {
+      "name": "TrialOneAUnstruc",
+      "macro": "valTrialOneAUnstruc",
+      "raw": 10,
+      "formatted": "10",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured subjects entering Wing A first",
+      "source": "chi-square"
+    },
+    {
+      "name": "TrialOneBUnstruc",
+      "macro": "valTrialOneBUnstruc",
+      "raw": 7,
+      "formatted": "7",
+      "fmt": "{:.0f}",
+      "desc": "Unstructured subjects entering Wing B first",
+      "source": "chi-square"
+    },
+    {
+      "name": "MeanTransitions",
+      "macro": "valMeanTransitions",
+      "raw": 26.771428571428572,
+      "formatted": "27",
+      "fmt": "{:.0f}",
+      "desc": "mean fire-to-fire transitions per subject",
+      "source": "Methods"
+    },
+    {
+      "name": "MdeWingRI",
+      "macro": "valMdeWingRI",
+      "raw": 0.01475551295108925,
+      "formatted": "0.015",
+      "fmt": "{:.3f}",
+      "desc": "WingRI minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "MdeWingRS",
+      "macro": "valMdeWingRS",
+      "raw": 0.02332776856719957,
+      "formatted": "0.023",
+      "fmt": "{:.3f}",
+      "desc": "WingRS minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "MdeSwitchRI",
+      "macro": "valMdeSwitchRI",
+      "raw": 0.1972870773203032,
+      "formatted": "0.20",
+      "fmt": "{:.2f}",
+      "desc": "SwitchRI minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "MdeSwitchRS",
+      "macro": "valMdeSwitchRS",
+      "raw": 0.25782472429820846,
+      "formatted": "0.26",
+      "fmt": "{:.2f}",
+      "desc": "SwitchRS minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "MdeBdyRI",
+      "macro": "valMdeBdyRI",
+      "raw": 0.2764940004029637,
+      "formatted": "0.28",
+      "fmt": "{:.2f}",
+      "desc": "BdyRI minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "MdeBdyRS",
+      "macro": "valMdeBdyRS",
+      "raw": 0.3284538300766829,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "BdyRS minimum detectable interaction at 80% power (log s)",
+      "source": "MDE = 2.80 x SE"
+    },
+    {
+      "name": "FiresRecorded",
+      "macro": "valFiresRecorded",
+      "raw": 973,
+      "formatted": "973",
+      "fmt": "{:.0f}",
+      "desc": "fire events recorded before censoring",
+      "source": "Methods"
+    },
+    {
+      "name": "WingNFires",
+      "macro": "valWingNFires",
+      "raw": 972,
+      "formatted": "972",
+      "fmt": "{:.0f}",
+      "desc": "censored fire events in the within-wing analysis sample",
+      "source": "Methods"
+    },
+    {
+      "name": "WingNFiresStruc",
+      "macro": "valWingNFiresStruc",
+      "raw": 494,
+      "formatted": "494",
+      "fmt": "{:.0f}",
+      "desc": "within-wing sample fires, Structured",
+      "source": "Methods"
+    },
+    {
+      "name": "WingNFiresUnstruc",
+      "macro": "valWingNFiresUnstruc",
+      "raw": 478,
+      "formatted": "478",
+      "fmt": "{:.0f}",
+      "desc": "within-wing sample fires, Unstructured",
+      "source": "Methods"
+    },
+    {
+      "name": "FiresCensoredHigh",
+      "macro": "valFiresCensoredHigh",
+      "raw": 1,
+      "formatted": "1",
+      "fmt": "{:.0f}",
+      "desc": "fire events removed by the 0.5-30 s censor",
+      "source": "Methods"
+    },
+    {
+      "name": "WingLockedN",
+      "macro": "valWingLockedN",
+      "raw": 2,
+      "formatted": "2",
+      "fmt": "{:.0f}",
+      "desc": "subjects with fires in only one wing",
+      "source": "wing exposure"
+    },
+    {
+      "name": "ImbalancedN",
+      "macro": "valImbalancedN",
+      "raw": 10,
+      "formatted": "10",
+      "fmt": "{:.0f}",
+      "desc": "subjects with < 20% or > 80% of fires in Wing A",
+      "source": "wing exposure"
+    },
+    {
+      "name": "ImbalancedStruc",
+      "macro": "valImbalancedStruc",
+      "raw": 2,
+      "formatted": "2",
+      "fmt": "{:.0f}",
+      "desc": "wing-imbalanced subjects, Structured",
+      "source": "wing exposure"
+    },
+    {
+      "name": "ImbalancedUnstruc",
+      "macro": "valImbalancedUnstruc",
+      "raw": 8,
+      "formatted": "8",
+      "fmt": "{:.0f}",
+      "desc": "wing-imbalanced subjects, Unstructured",
+      "source": "wing exposure"
+    },
+    {
+      "name": "EarlyMeanT",
+      "macro": "valEarlyMeanT",
+      "raw": 6.352659380952381,
+      "formatted": "6.4",
+      "fmt": "{:.1f}",
+      "desc": "mean time-to-extinguish on fires 1-3 (s)",
+      "source": "descriptive"
+    },
+    {
+      "name": "LateMeanT",
+      "macro": "valLateMeanT",
+      "raw": 3.2761326780821918,
+      "formatted": "3.3",
+      "fmt": "{:.1f}",
+      "desc": "mean time-to-extinguish on fires 25+ (s)",
+      "source": "descriptive"
+    },
+    {
+      "name": "FirstFireMeanT",
+      "macro": "valFirstFireMeanT",
+      "raw": 7.421758428571429,
+      "formatted": "7.4",
+      "fmt": "{:.1f}",
+      "desc": "mean time-to-extinguish on the first fire (s)",
+      "source": "descriptive"
+    },
+    {
+      "name": "AnnotNSubjStruc",
+      "macro": "valAnnotNSubjStruc",
+      "raw": 11,
+      "formatted": "11",
+      "fmt": "{:.0f}",
+      "desc": "annotated (U14+) subjects, Structured",
+      "source": "Methods"
+    },
+    {
+      "name": "AnnotNSubjUnstruc",
+      "macro": "valAnnotNSubjUnstruc",
+      "raw": 12,
+      "formatted": "12",
+      "fmt": "{:.0f}",
+      "desc": "annotated (U14+) subjects, Unstructured",
+      "source": "Methods"
+    },
+    {
+      "name": "AnnotFirstSubj",
+      "macro": "valAnnotFirstSubj",
+      "raw": 14,
+      "formatted": "14",
+      "fmt": "{:.0f}",
+      "desc": "first annotated subject ID",
+      "source": "Methods"
+    },
+    {
+      "name": "AnnotLastSubj",
+      "macro": "valAnnotLastSubj",
+      "raw": 36,
+      "formatted": "36",
+      "fmt": "{:.0f}",
+      "desc": "last annotated subject ID",
+      "source": "Methods"
+    },
+    {
+      "name": "SwitchPermTailPct",
+      "macro": "valSwitchPermTailPct",
+      "raw": 2.549999999999997,
+      "formatted": "2.5",
+      "fmt": "{:.1f}",
+      "desc": "switch permutation two-tailed tail percentage",
+      "source": "permutation null (2000)"
+    },
+    {
+      "name": "SwitchNStruc",
+      "macro": "valSwitchNStruc",
+      "raw": 476,
+      "formatted": "476",
+      "fmt": "{:.0f}",
+      "desc": "switch-sample fires, Structured",
+      "source": "Methods"
+    },
+    {
+      "name": "SwitchNUnstruc",
+      "macro": "valSwitchNUnstruc",
+      "raw": 461,
+      "formatted": "461",
+      "fmt": "{:.0f}",
+      "desc": "switch-sample fires, Unstructured",
+      "source": "Methods"
+    },
+    {
+      "name": "DirectEdgeStruc",
+      "macro": "valDirectEdgeStruc",
+      "raw": 478,
+      "formatted": "478",
+      "fmt": "{:.0f}",
+      "desc": "direct-edge fires, Structured",
+      "source": "Methods"
+    },
+    {
+      "name": "DirectEdgeUnstruc",
+      "macro": "valDirectEdgeUnstruc",
+      "raw": 470,
+      "formatted": "470",
+      "fmt": "{:.0f}",
+      "desc": "direct-edge fires, Unstructured",
+      "source": "Methods"
+    },
+    {
+      "name": "NullPctIsoUniform",
+      "macro": "valNullPctIsoUniform",
+      "raw": 13.043478260869565,
+      "formatted": "13.0",
+      "fmt": "{:.1f}",
+      "desc": "expected % VR-isomorphic under uniform sampling of labelled connected cubic graphs",
+      "source": "graph enumeration"
+    },
+    {
+      "name": "RplanQVR",
+      "macro": "valRplanQVR",
+      "raw": 0.33333333333333337,
+      "formatted": "0.33",
+      "fmt": "{:.2f}",
+      "desc": "modularity Q of the VR graph (wing partition)",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQMedian",
+      "macro": "valRplanQMedian",
+      "raw": 0.1171875,
+      "formatted": "0.12",
+      "fmt": "{:.2f}",
+      "desc": "RPLAN median modularity Q",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQMedianEight",
+      "macro": "valRplanQMedianEight",
+      "raw": 0.1611570247933884,
+      "formatted": "0.16",
+      "fmt": "{:.2f}",
+      "desc": "RPLAN median modularity Q, 8-room plans",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQPct",
+      "macro": "valRplanQPct",
+      "raw": 99.91082486995293,
+      "formatted": "99.9",
+      "fmt": "{:.1f}",
+      "desc": "percentile of the VR modularity within RPLAN",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQPctEight",
+      "macro": "valRplanQPctEight",
+      "raw": 99.70510173989973,
+      "formatted": "99.7",
+      "fmt": "{:.1f}",
+      "desc": "percentile of the VR modularity among 8-room RPLAN plans",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQEightAbove",
+      "macro": "valRplanQEightAbove",
+      "raw": 60,
+      "formatted": "60",
+      "fmt": "{:.0f}",
+      "desc": "8-room RPLAN plans with modularity >= VR",
+      "source": "modularity"
+    },
+    {
+      "name": "RplanQNValid",
+      "macro": "valRplanQNValid",
+      "raw": 80740,
+      "formatted": "80740",
+      "fmt": "{:.0f}",
+      "desc": "RPLAN plans with defined modularity",
+      "source": "modularity"
+    },
+    {
+      "name": "RoomClusterSilhouette",
+      "macro": "valRoomClusterSilhouette",
+      "raw": 0.7563778767636983,
+      "formatted": "0.76",
+      "fmt": "{:.2f}",
+      "desc": "silhouette score of the k = 8 camera-position clustering",
+      "source": "KMeans"
+    },
+    {
+      "name": "RoomClusterMinDist",
+      "macro": "valRoomClusterMinDist",
+      "raw": 3.6450373101003075,
+      "formatted": "3.6",
+      "fmt": "{:.1f}",
+      "desc": "minimum inter-centroid distance of the eight camera clusters (m)",
+      "source": "KMeans"
+    }
+  ]
+}

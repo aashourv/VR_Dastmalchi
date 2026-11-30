@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Inputs that are not distributed (see README.md)
+raw_vr_data/
+data/rplan/data.mat
+
+# LaTeX material lives in the manuscript package, not here
+*.tex
+!values.tex
+*.pdf
+!figures/*.pdf
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.bib
+
+# OS
+.DS_Store
