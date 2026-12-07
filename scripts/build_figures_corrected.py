@@ -153,7 +153,7 @@ def build_fig4(dr, P_hat):
     ax.set_title(r'$\bf{a}$  Memory-blurred transition matrix $\hat{P}(\eta = 0.80)$',
                   loc='left', fontsize=10.5)
     cbar = fig.colorbar(im, ax=ax, fraction=0.046, pad=0.04)
-    cbar.set_label(r'$\hat{P}(j \mid i)$', fontsize=9)
+    cbar.set_label(r'$\hat{P}_{ij}$', fontsize=9)
 
     # ---- Panel b: 2x2 within boundary rooms ----
     ax = axes[0, 1]

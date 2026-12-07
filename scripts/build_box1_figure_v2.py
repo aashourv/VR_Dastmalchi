@@ -120,15 +120,16 @@ ax_a.text(0.90, 1.32, 'Wing B', color=COL_U, fontsize=10, fontweight='bold')
 phat_macros = [(1, 'BoxOnePhatAThree'), (2, 'BoxOnePhatBThree'),
                (5, 'BoxOnePhatCThree'), (3, 'BoxOnePhatRThree'),
                (7, 'BoxOnePhatRSeven')]
+# Notation matches the text and the panel title: P_hat_{4j} (from R4 to Rj).
 phat_items = []
 for r, name in phat_macros:
-    shown = vchk(name, P_hat_80[focal-1, r-1], f'Box 1a P_hat(R{r}|R4)')
-    phat_items.append(f'$\\hat{{P}}(R{r}\\,|\\,R4) = {shown}$')
-ann_text = ('    '.join(phat_items[:3]) + '\n' + '    '.join(phat_items[3:]))
-ax_a.text(0.0, -1.30, ann_text, fontsize=8.6, ha='center', va='center',
-          color=COL_NEUTRAL, linespacing=1.5,
-          bbox=dict(facecolor='white', alpha=0.93, edgecolor='#bbb',
-                    boxstyle='round,pad=0.35'))
+    shown = vchk(name, P_hat_80[focal-1, r-1], f'Box 1a P_hat_4{r}')
+    phat_items.append(f'$\\hat{{P}}_{{4{r}}} = {shown}$')
+ann_text = '      '.join(phat_items)
+ax_a.text(0.0, -1.36, ann_text, fontsize=9.6, ha='center', va='center',
+          color=COL_NEUTRAL,
+          bbox=dict(facecolor='white', alpha=0.95, edgecolor='#c8c8c8',
+                    boxstyle='round,pad=0.45'))
 
 # ================================================================ panel c
 ax_c = fig.add_subplot(gs[1, 0])
