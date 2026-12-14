@@ -146,9 +146,16 @@ installation is needed for anything in this repository.
 See `CITATION.cff`. Dastmalchi, M. R., Goli, A., Lynn, C. W. & Ashourvan, A. (2026). The brain learns
 building topology before it knows the building. Manuscript.
 
+## Ethics and funding
+
+The University of Kansas Institutional Review Board determined that the study qualified as exempt human
+subjects research (protocol STUDY00152265); all participants gave oral informed consent. The study was
+supported through the General Research Fund by the School of Architecture & Design and the Office of
+Research at the University of Kansas.
+
 ## Authors
 
 - Mohammad R. Dastmalchi, School of Architecture & Design, University of Kansas
 - Amir Goli, School of Architecture & Design, University of Kansas
-- Christopher W. Lynn, Department of Physics, Yale University
+- Christopher W. Lynn, Department of Physics, Quantitative Biology Institute and Wu Tsai Institute, Yale University
 - Arian Ashourvan (corresponding author), Department of Psychology, University of Kansas — ashourvan@ku.edu
