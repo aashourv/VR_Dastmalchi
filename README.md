@@ -146,6 +146,12 @@ installation is needed for anything in this repository.
 See `CITATION.cff`. Dastmalchi, M. R., Goli, A., Lynn, C. W. & Ashourvan, A. (2026). The brain learns
 building topology before it knows the building. Manuscript.
 
+## Licence
+
+Code is released under the MIT licence (`LICENSE`). Data tables, generated values and figures are released
+under CC BY 4.0 (`LICENSE-DATA.md`), except the files under `data/rplan/`, which derive from the third-party
+RPLAN dataset and remain subject to its authors' data-use agreement.
+
 ## Ethics and funding
 
 The University of Kansas Institutional Review Board determined that the study qualified as exempt human

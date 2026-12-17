@@ -855,7 +855,12 @@ def derive_all(data_dir: str) -> dict[str, pd.DataFrame]:
 
 
 if __name__ == '__main__':
-    DATA = '/home/claude/new_data/Spatial Implicit Learning in VE/Data'
+    # Raw session logs are not distributed with this repository; point RAW_DATA
+    # (or the first command-line argument) at the folder that holds them.
+    import sys
+    DATA = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('RAW_DATA', '')
+    if not DATA or not os.path.isdir(DATA):
+        sys.exit('derive_tables.py: set RAW_DATA or pass the raw-log folder as an argument.')
     tables, meta, S = derive_all(DATA)
     print("=" * 64)
     print("DERIVATION COMPLETE")

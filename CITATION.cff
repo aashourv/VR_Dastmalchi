@@ -1,6 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the manuscript below."
 title: "VR_Dastmalchi: analysis code and data for 'The brain learns building topology before it knows the building'"
+license: MIT
 type: software
 repository-code: "https://github.com/aashourv/VR_Dastmalchi"
 authors:
